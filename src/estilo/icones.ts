@@ -25,6 +25,8 @@ const DESENHOS = {
   direita: `<path ${TRACO} d="m9.5 5 7 7-7 7"/>`,
   abaixo: `<path ${TRACO} d="m5 9 7 7 7-7"/>`,
   repetir: `<path ${TRACO} d="M19.5 12a7.5 7.5 0 1 1-2.3-5.4M19.5 3.4v4h-4"/>`,
+  desfazer: `<path ${TRACO} d="M8.5 5 4.5 9l4 4M5 9h9.5a5 5 0 0 1 0 10H9"/>`,
+  fechar: `<path ${TRACO} d="m6 6 12 12M18 6 6 18"/>`,
 } as const;
 
 export type NomeIcone = keyof typeof DESENHOS;

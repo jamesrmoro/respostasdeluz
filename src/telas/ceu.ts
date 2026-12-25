@@ -2,10 +2,12 @@ import { TAMANHOS, lerLetra, proximaLetra } from '../dados/letra';
 import { el } from '../dom';
 import { icone } from '../estilo/icones';
 import { bordaDoLivro, ilustracao } from '../estilo/ilustracoes';
+import { NOMES } from '../menu';
+import { passoAtual } from '../rotas';
 
 interface Ceu {
-  /** Lado esquerdo do topo: a data de hoje ou o caminho de volta. */
-  inicio: Node;
+  /** Lado esquerdo do topo: a data de hoje ou o caminho de volta. As abas não têm. */
+  inicio?: Node;
   /** Linha acima do título, como "Pergunta 1". */
   acima?: Node;
   titulo: string;
@@ -21,7 +23,7 @@ export function ceu({ inicio, acima, titulo, cena }: Ceu): HTMLElement {
     el(
       'div',
       { class: 'topo' },
-      inicio,
+      inicio ?? el('span'),
       botaoLetra(),
       el('a', { class: 'topo-botao', href: '#/sobre', 'aria-label': 'Sobre' }, icone('sobre')),
     ),
@@ -31,8 +33,11 @@ export function ceu({ inicio, acima, titulo, cena }: Ceu): HTMLElement {
   );
 }
 
-export function voltarParaHoje(): HTMLElement {
-  return el('a', { class: 'topo-inicio', href: '#/hoje' }, icone('esquerda'), 'Hoje');
+/** Volta para a tela que abriu esta. Quem chegou direto por um endereço vai para Hoje. */
+export function voltar(): HTMLElement {
+  const { origem = 'hoje' } = passoAtual();
+  const nome = origem === 'pergunta' || origem === 'sobre' ? 'Voltar' : NOMES[origem];
+  return el('a', { class: 'topo-inicio', href: '#/hoje', 'data-voltar': '' }, icone('esquerda'), nome);
 }
 
 /** Cada toque aumenta a letra da leitura. Depois da maior, volta ao tamanho normal. */

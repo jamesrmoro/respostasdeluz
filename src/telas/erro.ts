@@ -4,7 +4,7 @@ import { ceu } from './ceu';
 
 export function telaErro(tentarDeNovo: () => void): Node[] {
   return [
-    ceu({ inicio: el('span'), titulo: 'Não foi possível carregar', cena: 'horizonte-01' }),
+    ceu({ titulo: 'Não foi possível carregar', cena: 'horizonte-01' }),
     el(
       'div',
       { class: 'pagina' },

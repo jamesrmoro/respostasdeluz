@@ -1,0 +1,242 @@
+/* Caminho: uma trilha que desce pelas quatro partes, com uma pedra por pergunta. */
+.trilha,
+.trilha ol,
+.guardadas {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trilha {
+  --marco: min(2.875rem, 60px);
+  --pedra: min(2.25rem, 48px);
+  --linha: 4px;
+  --texto: calc(var(--marco) + 14px);
+  /* Da coluna do texto até a linha, para a esquerda. */
+  --recuo: calc((var(--marco) - var(--linha)) / 2 - var(--texto));
+
+  margin-top: 12px;
+}
+
+.trilha small,
+.guardadas small {
+  display: block;
+  color: var(--tinta-suave);
+  font-size: var(--t-miudo);
+  font-weight: 600;
+}
+
+.parte {
+  position: relative;
+  padding: 0 0 32px var(--texto);
+}
+
+/* A linha do caminho: pontilhada onde a pessoa ainda não chegou... */
+.parte::before,
+.parte:not(.futura) h2::before,
+.capitulo summary::before,
+.pedra::before {
+  position: absolute;
+  border-left: var(--linha) solid var(--lavanda);
+  content: '';
+}
+
+.parte::before {
+  top: calc(var(--marco) / 2);
+  bottom: calc(var(--marco) / -2);
+  left: calc(var(--texto) + var(--recuo));
+}
+
+.parte:has(+ .futura)::before,
+.futura::before {
+  border-left-style: dotted;
+}
+
+/* ...e cheia por cima do trecho já percorrido, até a última pedra. */
+.parte h2::before {
+  top: calc(var(--marco) / 2);
+  bottom: -14px;
+  left: var(--recuo);
+}
+
+.capitulo summary::before {
+  top: -16px;
+  bottom: -8px;
+  left: calc(var(--recuo) - 2px);
+}
+
+.pedra::before {
+  top: 0;
+  bottom: 0;
+  left: var(--recuo);
+}
+
+.parte:has(+ .futura) .capitulo:last-child .pedra:last-child::before {
+  bottom: 50%;
+}
+
+.parte:last-child {
+  padding-bottom: 8px;
+}
+
+.parte:last-child::before {
+  display: none;
+}
+
+.marco,
+.pedra-numero {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.marco {
+  top: 0;
+  left: 0;
+  width: var(--marco);
+  height: var(--marco);
+  background: var(--violeta);
+  color: var(--branco);
+  font-size: min(1.375rem, 30px);
+}
+
+.futura .marco {
+  border: 3px solid var(--lavanda);
+  background: var(--papel);
+  color: var(--tinta-suave);
+}
+
+.trilha h2 {
+  position: relative;
+  min-height: var(--marco);
+  font-size: calc(1.375rem * var(--letra-titulo));
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.trilha h2 small {
+  line-height: 1.2;
+}
+
+.futura h2 {
+  color: var(--tinta-suave);
+}
+
+.por-vir {
+  color: var(--tinta-suave);
+  font-size: var(--t-apoio);
+}
+
+.capitulo {
+  margin-top: 14px;
+}
+
+.capitulo summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 8px 14px 8px 18px;
+  border: 2px solid var(--lavanda);
+  border-radius: 20px;
+  background: var(--papel);
+  font-size: var(--t-apoio);
+  font-weight: 700;
+  line-height: 1.25;
+  list-style: none;
+  cursor: pointer;
+}
+
+.capitulo summary::-webkit-details-marker {
+  display: none;
+}
+
+.capitulo summary .icone {
+  margin-left: auto;
+  transition: transform 0.2s ease;
+}
+
+.capitulo[open] summary .icone {
+  transform: rotate(180deg);
+}
+
+.capitulo ol {
+  padding-top: 6px;
+}
+
+.pedra {
+  position: relative;
+}
+
+.pedra-numero {
+  top: 50%;
+  left: calc((var(--marco) + var(--pedra)) / -2 - 14px);
+  width: var(--pedra);
+  height: var(--pedra);
+  background: var(--lavanda-clara);
+  box-shadow: 0 0 0 4px var(--papel);
+  font-size: min(0.875rem, 19px);
+  transform: translateY(-50%);
+}
+
+.de-hoje .pedra-numero {
+  background: var(--luz);
+}
+
+.pedra a {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 8px 0;
+  font-size: var(--t-apoio);
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.de-hoje a {
+  font-weight: 700;
+}
+
+/* Favoritas */
+.guardadas {
+  display: grid;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.guardadas li {
+  padding: 16px 20px 4px;
+  border: 2px solid var(--lavanda);
+  border-radius: 24px;
+}
+
+.guardadas a {
+  display: block;
+  font-size: calc(1.1875rem * var(--letra));
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.guardadas .link {
+  margin-left: -4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: var(--t-botao);
+  font-weight: 600;
+}
+
+.guardadas .removida {
+  border-style: dashed;
+}
+
+.guardadas .removida a {
+  opacity: 0.55;
+}

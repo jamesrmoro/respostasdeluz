@@ -4,9 +4,11 @@ import { aplicarLetra } from './dados/letra';
 import { carregarPerguntas, type Pergunta } from './dados/perguntas';
 import { abrirDia } from './dados/progresso';
 import { desenharMenu, NOMES } from './menu';
-import { lerRota, ligarRotas, type Rota } from './rotas';
+import { lerRota, ligarRotas, type Passo, type Rota } from './rotas';
+import { telaCaminho } from './telas/caminho';
 import { telaEmBreve } from './telas/em-breve';
 import { telaErro } from './telas/erro';
+import { telaFavoritas } from './telas/favoritas';
 import { telaHoje } from './telas/hoje';
 import { telaPergunta } from './telas/pergunta';
 
@@ -21,9 +23,18 @@ function montar(rota: Rota): Node[] {
   diaNaTela = hoje();
   const situacao = abrirDia(perguntas, diaNaTela);
 
-  if (rota.tela === 'hoje') return telaHoje(situacao);
-  if (rota.tela === 'pergunta') return telaPergunta(rota.id, situacao) ?? telaHoje(situacao);
-  return telaEmBreve(rota.tela);
+  switch (rota.tela) {
+    case 'hoje':
+      return telaHoje(situacao);
+    case 'pergunta':
+      return telaPergunta(rota.id, situacao) ?? telaHoje(situacao);
+    case 'caminho':
+      return telaCaminho(situacao);
+    case 'favoritas':
+      return telaFavoritas(situacao);
+    default:
+      return telaEmBreve(rota.tela);
+  }
 }
 
 function tituloDaPagina(rota: Rota): string {
@@ -40,10 +51,15 @@ function desenhar(): void {
   window.scrollTo(0, 0);
 }
 
-/** Ao trocar de tela, o leitor de tela continua a partir do título novo. */
-function trocarDeTela(): void {
+/**
+ * Ao trocar de tela, o leitor de tela continua a partir do título novo. Ao voltar para
+ * uma lista, a pessoa encontra a mesma rolagem e o link que tinha tocado.
+ */
+function trocarDeTela(volta?: Passo): void {
   desenhar();
-  tela.querySelector('h1')?.focus({ preventScroll: true });
+  const link = volta?.foco && tela.querySelector<HTMLElement>(`.pagina a[href="${volta.foco}"]`);
+  (link || tela.querySelector('h1'))?.focus({ preventScroll: true });
+  if (volta?.rolagem) window.scrollTo(0, volta.rolagem);
 }
 
 async function carregar(): Promise<void> {

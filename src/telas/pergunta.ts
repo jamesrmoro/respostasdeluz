@@ -1,5 +1,5 @@
 import type { Situacao } from '../dados/progresso';
-import { voltarParaHoje } from './ceu';
+import { voltar } from './ceu';
 import { telaLeitura } from './leitura';
 
 /** Uma pergunta já recebida. Devolve null se a pessoa ainda não a recebeu. */
@@ -12,7 +12,7 @@ export function telaPergunta(id: number, { deHoje, recebidas }: Situacao): Node[
   const proxima = recebidas[posicao + 1];
   return telaLeitura({
     pergunta,
-    inicio: voltarParaHoje(),
+    inicio: voltar(),
     anterior: anterior && `#/pergunta/${anterior.id}`,
     proxima: proxima && (proxima === deHoje ? '#/hoje' : `#/pergunta/${proxima.id}`),
   });
