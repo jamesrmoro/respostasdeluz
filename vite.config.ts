@@ -32,4 +32,10 @@ function rascunhosNoDev(): Plugin {
 
 export default defineConfig({
   plugins: [rascunhosNoDev()],
+  build: {
+    modulePreload: { polyfill: false },
+    rolldownOptions: {
+      input: { app: 'index.html', privacidade: 'privacidade/index.html' },
+    },
+  },
 });

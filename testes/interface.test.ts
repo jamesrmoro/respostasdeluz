@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 // Regras do briefing para tudo o que aparece na tela.
-const fontes = import.meta.glob(['../src/**/*.{ts,css}', '../index.html', '../public/manifest.webmanifest'], {
+const fontes = import.meta.glob(['../src/**/*.{ts,css}', '../index.html', '../privacidade/index.html', '../public/**/*.{json,webmanifest}'], {
   query: '?raw',
   import: 'default',
   eager: true,

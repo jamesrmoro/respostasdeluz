@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="text-scale" content="scale" />
+    <title>Política de privacidade | Respostas de Luz</title>
+    <meta name="description" content="Política de privacidade do app Respostas de Luz, da Sprint Codes." />
+    <meta name="theme-color" content="#2A2468" />
+    <meta name="color-scheme" content="only light" />
+    <link rel="icon" href="/icons/icone.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/estilo/privacidade.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="faixa">
+        <a id="voltar" href="/">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m14.5 5-7 7 7 7"
+            />
+          </svg>
+          Respostas de Luz
+        </a>
+        <h1>Política de privacidade</h1>
+        <p>App Respostas de Luz, da Sprint Codes. Vale a partir de 25 de dezembro de 2026.</p>
+      </header>
+
+      <main class="politica">
+        <h2>Em resumo</h2>
+        <p>
+          O Respostas de Luz não pede cadastro, não tem anúncios, não usa rastreadores nem estatísticas e não vende nem
+          compartilha dados pessoais.
+        </p>
+
+        <h2>O que fica no seu aparelho</h2>
+        <p>
+          As perguntas que você já recebeu, as suas favoritas, o tamanho da letra e uma cópia dos textos ficam guardados só
+          no seu aparelho. Nós não recebemos essas informações.
+        </p>
+        <p>Para apagar tudo, limpe os dados do app ou do site nos ajustes do aparelho.</p>
+
+        <h2>O que passa pela internet</h2>
+        <p>
+          O app busca as perguntas e a lista de outros apps em um servidor do Firebase Hosting, serviço do Google. Como em
+          qualquer site, esse servidor recebe o endereço IP da conexão. O Google usa essa informação para evitar abusos e
+          medir o uso do servidor, e a guarda por alguns meses. Nós não usamos o endereço IP para identificar você nem para
+          saber onde você está. A conexão é sempre criptografada (https).
+        </p>
+        <p>
+          Mais detalhes na
+          <a href="https://firebase.google.com/support/privacy" rel="noopener">página de privacidade do Firebase</a>.
+        </p>
+
+        <h2>Quando você sai do app</h2>
+        <ul>
+          <li>Ao compartilhar, a imagem é criada no aparelho e vai para o aplicativo que você escolher.</li>
+          <li>Ao tocar em outro app da Sprint Codes, abre a Google Play, que tem a sua própria política.</li>
+          <li>Se você escrever para nós, usamos o seu contato só para responder.</li>
+        </ul>
+
+        <h2>Crianças e adolescentes</h2>
+        <p>O app não coleta dados pessoais de nenhuma pessoa, de qualquer idade.</p>
+
+        <h2>Os seus direitos</h2>
+        <p>
+          A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante que você pergunte sobre os seus dados e peça a correção
+          ou a exclusão deles. Como não temos cadastro, só teríamos as mensagens que você nos enviar. Para pedir a exclusão
+          delas, use o contato abaixo.
+        </p>
+
+        <h2>Mudanças</h2>
+        <p>Se algo mudar no app, esta página será atualizada, com a nova data no topo.</p>
+
+        <h2>Contato</h2>
+        <p>
+          Sprint Codes<br />
+          <a href="mailto:contato@sprintcodes.com.br?subject=Privacidade%20no%20Respostas%20de%20Luz">contato@sprintcodes.com.br</a>
+        </p>
+      </main>
+    </div>
+    <script type="module">
+      // Quem veio do app volta para o mesmo lugar, sem abrir o app de novo.
+      document.querySelector('#voltar').addEventListener('click', (evento) => {
+        if (!document.referrer.startsWith(location.origin) || history.length < 2) return;
+        evento.preventDefault();
+        history.back();
+      });
+    </script>
+  </body>
+</html>

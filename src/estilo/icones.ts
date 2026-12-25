@@ -21,6 +21,9 @@ const DESENHOS = {
   livro: `<path fill="currentColor" d="M11 7.4C8.6 5.6 5.5 5.2 2 6v12.4c3.4-.8 6.6-.4 9 1.3V7.4ZM13 7.4c2.4-1.8 5.5-2.2 9-1.4v12.4c-3.4-.8-6.6-.4-9 1.3V7.4Z"/>`,
   reflexo: `<path fill="currentColor" d="M6.4 13a5.6 5.6 0 0 1 11.2 0Z"/>
     <path ${TRACO} d="M12 3v.8M4.9 6l.6.6M19.1 6l-.6.6M3.4 16.6h17.2M8 20.4h8"/>`,
+  cadeado: `<path ${TRACO} d="M8 10.5V7.4a4 4 0 0 1 8 0v3.1"/><rect x="4.4" y="10.2" width="15.2" height="11" rx="3.4" fill="currentColor"/>`,
+  conversa: `<path fill="currentColor" d="M12 3.4c5.3 0 9.4 3.6 9.4 8.1s-4.1 8.1-9.4 8.1c-1 0-2-.1-2.9-.4l-4 1.9c-.6.3-1.2-.3-1-.9l.9-3.2c-1.5-1.4-2.4-3.3-2.4-5.5 0-4.5 4.1-8.1 9.4-8.1Z"/>`,
+  email: `<rect ${TRACO} x="3" y="5" width="18" height="14" rx="3.4"/><path ${TRACO} d="m4.5 7.5 7.5 5.5 7.5-5.5"/>`,
   esquerda: `<path ${TRACO} d="m14.5 5-7 7 7 7"/>`,
   direita: `<path ${TRACO} d="m9.5 5 7 7-7 7"/>`,
   abaixo: `<path ${TRACO} d="m5 9 7 7 7-7"/>`,

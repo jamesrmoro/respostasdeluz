@@ -1,0 +1,88 @@
+/* Outros apps */
+.vitrine {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(calc(8rem * var(--letra)), 100%), 1fr));
+  gap: 24px 16px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vitrine a {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  font-size: var(--t-apoio);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.vitrine-icone {
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 24px;
+  background: var(--lavanda-clara);
+  color: var(--violeta);
+  font-size: 44px;
+  font-weight: 800;
+  object-fit: cover;
+}
+
+/* Só aparece se a internet demorar. */
+.esperando {
+  color: var(--tinta-suave);
+  animation: surgir 0.3s 0.6s backwards;
+}
+
+.contato {
+  margin-top: auto;
+  padding-top: 44px;
+  text-align: center;
+}
+
+.contato h2 {
+  font-size: var(--t-apoio);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.contato .acoes {
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.contato .botao {
+  flex: 0 1 9rem;
+}
+
+/* Sobre */
+.sobre section + section {
+  margin-top: 30px;
+}
+
+.sobre section > p {
+  margin-top: 6px;
+  font-size: calc(1.1875rem * var(--letra));
+  line-height: 1.45;
+}
+
+.sobre .acoes {
+  margin-top: 12px;
+}
+
+.sobre .acoes .botao {
+  flex: 0 1 9rem;
+}
+
+.versao {
+  margin-top: auto;
+  padding-top: 36px;
+  color: var(--tinta-suave);
+  font-size: var(--t-miudo);
+  text-align: center;
+}

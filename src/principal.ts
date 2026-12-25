@@ -6,11 +6,12 @@ import { abrirDia } from './dados/progresso';
 import { desenharMenu, NOMES } from './menu';
 import { lerRota, ligarRotas, type Passo, type Rota } from './rotas';
 import { telaCaminho } from './telas/caminho';
-import { telaEmBreve } from './telas/em-breve';
 import { telaErro } from './telas/erro';
 import { telaFavoritas } from './telas/favoritas';
 import { telaHoje } from './telas/hoje';
+import { telaOutrosApps } from './telas/outros-apps';
 import { telaPergunta } from './telas/pergunta';
+import { telaSobre } from './telas/sobre';
 
 const tela = document.querySelector<HTMLElement>('#tela')!;
 
@@ -32,8 +33,10 @@ function montar(rota: Rota): Node[] {
       return telaCaminho(situacao);
     case 'favoritas':
       return telaFavoritas(situacao);
-    default:
-      return telaEmBreve(rota.tela);
+    case 'outros-apps':
+      return telaOutrosApps();
+    case 'sobre':
+      return telaSobre();
   }
 }
 
