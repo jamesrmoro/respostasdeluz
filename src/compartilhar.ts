@@ -1,21 +1,35 @@
 import { avisar } from './aviso';
 import type { Pergunta } from './dados/perguntas';
+import { criarImagem } from './imagem';
 
-/**
- * Envia a pergunta e a resposta como texto. A imagem vertical do briefing entra
- * na etapa 5, neste mesmo lugar.
- */
+let ocupado = false;
+
+/** Envia a imagem da pergunta para o app que a pessoa escolher. Onde não dá, salva no aparelho. */
 export async function compartilhar(p: Pergunta): Promise<void> {
-  const texto = `${p.pergunta}\n\n${p.resposta}\n\nO Livro dos Espíritos, pergunta ${p.id}\nApp Respostas de Luz`;
+  if (ocupado) return;
+  ocupado = true;
   try {
-    if (navigator.share) {
-      await navigator.share({ title: 'Respostas de Luz', text: texto });
+    const arquivo = new File([await criarImagem(p)], `respostas-de-luz-${p.id}.png`, { type: 'image/png' });
+    if (navigator.canShare?.({ files: [arquivo] })) {
+      await navigator.share({ files: [arquivo] });
     } else {
-      await navigator.clipboard.writeText(texto);
-      avisar('Texto copiado');
+      salvar(arquivo);
+      avisar('Imagem salva');
     }
   } catch (erro) {
     // AbortError: a pessoa fechou a janela de compartilhar.
-    if ((erro as Error).name !== 'AbortError') avisar('Não foi possível compartilhar');
+    if ((erro as Error).name === 'AbortError') return;
+    console.error(erro);
+    avisar('Não foi possível compartilhar');
+  } finally {
+    ocupado = false;
   }
+}
+
+function salvar(arquivo: File): void {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(arquivo);
+  link.download = arquivo.name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
 }

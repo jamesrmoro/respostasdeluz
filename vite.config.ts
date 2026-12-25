@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
 import { defineConfig, type Plugin } from 'vite';
 import { PASTA, lerConteudo, paraOApp } from './scripts/regras-conteudo.mjs';
 
@@ -30,8 +32,41 @@ function rascunhosNoDev(): Plugin {
   };
 }
 
+/**
+ * No build, gera o sw.js com a lista dos arquivos do app. A versão sai do conteúdo deles:
+ * só muda, e só faz o aparelho baixar tudo de novo, quando algum arquivo muda.
+ */
+function usoSemInternet(): Plugin {
+  const publicos = ['icons/icone.svg', 'manifest.webmanifest'];
+  return {
+    name: 'uso-sem-internet',
+    apply: 'build',
+    generateBundle: {
+      order: 'post',
+      async handler(_opcoes, pacote) {
+        const conteudos = new Map<string, string | Uint8Array>();
+        for (const [nome, item] of Object.entries(pacote)) {
+          conteudos.set(nome, item.type === 'chunk' ? item.code : item.source);
+        }
+        for (const nome of publicos) conteudos.set(nome, await readFile(`public/${nome}`));
+        if (!conteudos.has('index.html')) this.error('O index.html não entrou na lista do sw.js');
+
+        const modelo = await readFile('src/sw.js', 'utf8');
+        const versao = createHash('sha256').update(modelo);
+        for (const nome of [...conteudos.keys()].sort()) versao.update(nome).update(conteudos.get(nome)!);
+        const caminhos = [...conteudos.keys()].map((nome) => `/${nome.replace(/index\.html$/, '')}`);
+        const codigo = modelo
+          .replace('__VERSAO__', versao.digest('hex').slice(0, 12))
+          .replace("['__ARQUIVOS__']", JSON.stringify(caminhos.sort()));
+        if (codigo.includes('__')) this.error('O src/sw.js mudou e a lista de arquivos não foi preenchida');
+        this.emitFile({ type: 'asset', fileName: 'sw.js', source: codigo });
+      },
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [rascunhosNoDev()],
+  plugins: [rascunhosNoDev(), usoSemInternet()],
   build: {
     modulePreload: { polyfill: false },
     rolldownOptions: {

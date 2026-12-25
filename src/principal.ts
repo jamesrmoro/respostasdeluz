@@ -74,6 +74,12 @@ async function carregar(): Promise<void> {
   }
 }
 
+function guardarParaUsarSemInternet(): void {
+  navigator.serviceWorker?.register('/sw.js').catch(console.error);
+  // Instalado, pede ao navegador que não apague as favoritas quando faltar espaço.
+  if (matchMedia('(display-mode: standalone)').matches) void navigator.storage?.persist();
+}
+
 // O app pode ficar aberto de um dia para o outro. Ao voltar para ele, vira o dia.
 document.addEventListener('visibilitychange', async () => {
   if (document.visibilityState !== 'visible' || hoje() === diaNaTela) return;
@@ -86,3 +92,4 @@ ligarRotas(trocarDeTela);
 await carregar();
 desenhar();
 await fecharAbertura();
+if (import.meta.env.PROD) guardarParaUsarSemInternet();
