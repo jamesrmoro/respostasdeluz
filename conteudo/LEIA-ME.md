@@ -23,6 +23,8 @@ npm run aprovar -- "Nome de quem revisou" 1 2 4-9
 Aprovar quer dizer que uma pessoa leu a tradução ao lado do francês, leu a reflexão e concorda com as duas.
 Para voltar atrás, use `npm run aprovar -- --desfazer 4`.
 
+A revisão pode ser feita em partes. Depois de registrar as aprovadas, gere a folha de novo: ficam só as que faltam.
+
 ## Como preparar uma pergunta
 
 1. Copie um arquivo de `perguntas/` e troque os textos. `id` é o número no livro e `ordem` é a posição na sequência do app.

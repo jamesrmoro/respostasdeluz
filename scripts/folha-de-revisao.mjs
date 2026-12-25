@@ -4,6 +4,7 @@
 //
 //   npm run folha
 
+import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { lerConteudo } from './regras-conteudo.mjs';
@@ -18,8 +19,12 @@ const textos = (p) => [p, ...p.subitens].map(fala).join('');
 const linkDaPagina = ({ pagina, imagem }) =>
   imagem ? ` <a href="${html(imagem)}" target="_blank" rel="noopener">página ${pagina}</a>` : '';
 
+/** Muda quando algum texto da ficha muda. Assim, uma marcação só vale para o texto que a pessoa leu. */
+const versao = (p) =>
+  createHash('sha256').update(textos(p.original) + textos(p) + p.reflexao).digest('hex').slice(0, 8);
+
 const ficha = (p) => `
-<article data-id="${p.id}">
+<article data-id="${p.id}" data-versao="${versao(p)}">
   <h2>${p.id} <small>Parte ${p.parte}, capítulo ${p.capitulo}</small></h2>
   ${p.nota ? `<p class="nota"><strong>Atenção.</strong> ${html(p.nota)}</p>` : ''}
   <div class="lado">
@@ -44,7 +49,7 @@ article{border-top:3px solid #eceafb}h2{font-size:1.75rem;line-height:1.2}h2 sma
 .voto{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}label,button,.voto a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 14px;border:2px solid #2a2468;border-radius:24px;background:none;color:inherit;font:700 1.0625rem 'Baloo 2',sans-serif;cursor:pointer;text-decoration:none}
 label:has(:checked),button{background:#ffc533}[type=radio]{width:20px;height:20px;margin:0;accent-color:#2a2468}textarea,#nome{width:100%;padding:10px 14px;border:2px solid #2a2468;border-radius:16px;font:inherit;color:inherit;background:#fff}
 footer{position:fixed;inset:auto 0 0;display:flex;justify-content:center;align-items:center;gap:16px;padding:12px 20px;background:#2a2468;color:#fff}footer button{color:#2a2468}
-dialog{width:min(560px,calc(100% - 32px));padding:20px;border:0;border-radius:24px;color:inherit;background:#fffbf2}dialog::backdrop{background:rgb(42 36 104/.7)}dialog h2{margin-bottom:12px}dialog textarea{margin-top:12px}`;
+dialog{width:min(560px,calc(100% - 32px));padding:20px;border:0;border-radius:24px;color:inherit;background:#fffbf2}dialog::backdrop{background:rgb(42 36 104/.7)}dialog h2{margin-bottom:12px}dialog textarea{margin-top:12px}#dica{margin-top:8px;font-size:.9375rem;color:#5b5596}`;
 
 // Roda no navegador de quem revisa.
 const comportamento = () => {
@@ -57,6 +62,7 @@ const comportamento = () => {
     }
   })();
   const votos = (dados.votos ??= {});
+  const fichas = [...document.querySelectorAll('article')];
   const [contagem, janela, nome, recado, copiar] = ['contagem', 'janela', 'nome', 'recado', 'copiar'].map((id) =>
     document.getElementById(id),
   );
@@ -74,31 +80,36 @@ const comportamento = () => {
       .join(', ');
 
   const atualizar = () => {
+    let guarda = 'As marcações ficam guardadas neste aparelho. Dá para parar, voltar depois e enviar em partes.';
     try {
       localStorage.setItem(CHAVE, JSON.stringify(dados));
     } catch {
-      // Sem espaço para guardar: as marcações valem até fechar a página.
+      guarda = 'Este navegador não guarda as marcações. Envie o resultado antes de fechar a página.';
     }
-    const com = (voto) => Object.keys(votos).filter((id) => votos[id].voto === voto).map(Number).sort((a, b) => a - b);
+    document.getElementById('guarda').textContent = guarda;
+    const com = (voto) => fichas.map((f) => f.dataset.id).filter((id) => votos[id]?.voto === voto).map(Number);
+    const faltam = com(undefined);
     const mudar = com('mudar').map((id) => `${id}: ${votos[id].texto?.trim() || 'precisa mudar'}`);
-    contagem.textContent = `${com('sim').length} de ${document.querySelectorAll('article').length} aprovadas`;
+    contagem.textContent = `${com('sim').length} de ${fichas.length} aprovadas`;
     recado.value = [
       `Revisão feita por: ${dados.nome || '(escreva o seu nome)'}`,
       `Aprovadas: ${resumir(com('sim')) || 'nenhuma ainda'}`,
       ...(mudar.length ? ['Para mudar:', ...mudar] : []),
+      ...(faltam.length ? [`Faltam: ${resumir(faltam)}`] : []),
     ].join('\n');
     copiar.textContent = 'Copiar';
     document.getElementById('whatsapp').href = `https://wa.me/?text=${encodeURIComponent(recado.value)}`;
   };
 
-  for (const ficha of document.querySelectorAll('article')) {
-    const { id } = ficha.dataset;
+  for (const ficha of fichas) {
+    const { id, versao } = ficha.dataset;
+    if (votos[id]?.versao && votos[id].versao !== versao) delete votos[id].voto;
     const texto = ficha.querySelector('textarea');
     const mostrar = () => (texto.hidden = votos[id]?.voto !== 'mudar');
     for (const opcao of ficha.querySelectorAll('input')) {
       opcao.checked = votos[id]?.voto === opcao.value;
       opcao.addEventListener('change', () => {
-        votos[id] = { ...votos[id], voto: opcao.value };
+        votos[id] = { ...votos[id], voto: opcao.value, versao };
         mostrar();
         atualizar();
       });
@@ -150,13 +161,15 @@ await writeFile(
     <li>Leia a tradução: ela precisa dizer o mesmo que o francês, sem ideia a mais.</li>
     <li>Leia a reflexão: ela é do app e precisa respeitar o livro.</li>
   </ol>
+  <p id="guarda">Os botões não funcionam aqui. Abra a folha em um navegador, como o Chrome ou o Safari.</p>
 </header>
 <main>${pendentes.map(ficha).join('')}
 </main>
 <footer><span id="contagem" role="status"></span><button id="abrir" type="button">Enviar resultado</button></footer>
 <dialog id="janela" aria-labelledby="titulo">
   <h2 id="titulo">Resultado da revisão</h2>
-  <input id="nome" placeholder="Seu nome" aria-label="Seu nome" autocomplete="name" />
+  <input id="nome" placeholder="Seu nome" aria-label="Seu nome" aria-describedby="dica" autocomplete="name" />
+  <p id="dica">Ele fica registrado com a aprovação e pode ser público. Se preferir, use só o primeiro nome.</p>
   <textarea id="recado" rows="7" readonly aria-label="Recado"></textarea>
   <div class="voto"><a id="whatsapp" target="_blank" rel="noopener">WhatsApp</a><button id="copiar" type="button">Copiar</button><button id="fechar" type="button" style="background:none">Fechar</button></div>
 </dialog>

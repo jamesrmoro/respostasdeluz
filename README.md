@@ -90,7 +90,7 @@ Só entram links `https://`. Os outros apps da Sprint Codes podem ler o mesmo ar
 | Projeto no Firebase | `respostas-de-luz` | `.firebaserc` |
 | Package ID | `br.com.sprintcodes.respostasdeluz` | `src/config.ts` e `public/manifest.webmanifest` |
 | Edição em francês | 2ª edição, Paris, Didier, 1860 | `conteudo/` |
-| Quem revisa o conteúdo | Ninguém ainda | `npm run aprovar` |
+| Quem revisa o conteúdo | Outra pessoa, ainda sem nome | `npm run aprovar` |
 | Contato | `contato@sprintcodes.com.br`, sem WhatsApp | `public/vitrine/apps.json`, `src/config.ts` e `privacidade/index.html` |
 | Endereço do `apps.json` | Junto deste app, em `/vitrine/apps.json` | `src/config.ts` |
 | Apps da vitrine | Nenhum ainda | `public/vitrine/apps.json` |
