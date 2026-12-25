@@ -1,0 +1,68 @@
+#abertura {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--violeta);
+  transition: opacity 0.35s ease;
+}
+
+#abertura.saindo {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#abertura svg {
+  width: min(90vw, 350px, 46vh);
+  fill: none;
+}
+
+/* O nome fica em duas linhas, como no logo aprovado. */
+#abertura p {
+  color: var(--branco);
+  font-size: min(19vw, 74px, 11vh);
+  font-weight: 800;
+  line-height: 0.95;
+  text-align: center;
+  animation: surgir 0.7s ease-out 0.5s backwards;
+}
+
+#abertura p span {
+  display: block;
+  color: var(--luz);
+}
+
+#abertura .sol {
+  animation: nascer-abertura 1.3s cubic-bezier(0.2, 0.7, 0.2, 1) 0.1s backwards;
+}
+
+#abertura .raios {
+  animation: surgir 0.5s ease-out 0.9s backwards;
+}
+
+/* Sem JavaScript a abertura não sai da tela, então o aviso aparece sobre ela. */
+noscript {
+  position: fixed;
+  inset: auto 24px 32px;
+  z-index: 11;
+  color: var(--branco);
+  font-size: 1.125rem;
+  text-align: center;
+  text-wrap: balance;
+}
+
+@keyframes nascer-abertura {
+  from {
+    transform: translateY(190px);
+  }
+}
+
+@keyframes surgir {
+  from {
+    opacity: 0;
+  }
+}

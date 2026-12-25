@@ -1,0 +1,23 @@
+{
+  "name": "respostas-de-luz",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Uma pergunta de O Livro dos Espíritos por dia, com a resposta do livro e uma reflexão.",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "conteudo": "node scripts/gerar-conteudo.mjs",
+    "build": "npm run conteudo && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run conteudo -- --publicar && npm test && npm run build && npx firebase-tools deploy --only hosting"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

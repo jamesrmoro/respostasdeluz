@@ -1,0 +1,20 @@
+{
+  "id": 4,
+  "ordem": 3,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Où peut-on trouver la preuve de l’existence de Dieu ?",
+    "resposta": "Dans un axiome que vous appliquez à vos sciences : il n’y a pas d’effet sans cause. Cherchez la cause de tout ce qui n’est pas l’œuvre de l’homme, et votre raison vous répondra.",
+    "subitens": []
+  },
+  "pergunta": "Onde podemos encontrar a prova da existência de Deus?",
+  "resposta": "Em um axioma que vocês aplicam às suas ciências: não há efeito sem causa. Procurem a causa de tudo o que não é obra do homem, e a sua razão responderá.",
+  "subitens": [],
+  "reflexao": "Uma trilha no capim conta que alguém passou por ali. Quem a segue aprende um pouco sobre quem veio antes, mesmo sem ver seu rosto. Hoje, escolha algo que ninguém fabricou e pergunte de onde veio.",
+  "ilustracao": "trilha-01"
+}

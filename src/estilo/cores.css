@@ -1,0 +1,16 @@
+:root {
+  /* Marca */
+  --violeta: #2a2468;
+  --luz: #ffc533;
+  --branco: #ffffff;
+
+  /* Leitura */
+  --papel: #fffbf2;
+  --tinta: var(--violeta);
+  --tinta-suave: #5b5596;
+
+  /* Apoio: tons do mesmo violeta */
+  --lavanda: #cfcbf2;
+  --lavanda-clara: #eceafb;
+  --fora: #1e1950;
+}

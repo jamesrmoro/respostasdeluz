@@ -1,0 +1,20 @@
+{
+  "id": 5,
+  "ordem": 4,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Quelle conséquence peut-on tirer du sentiment intuitif que tous les hommes portent en eux-mêmes de l’existence de Dieu ?",
+    "resposta": "Que Dieu existe ; car d’où lui viendrait ce sentiment s’il ne reposait sur rien ? C’est encore une suite du principe qu’il n’y a pas d’effet sans cause.",
+    "subitens": []
+  },
+  "pergunta": "O que podemos concluir do sentimento intuitivo da existência de Deus, que todas as pessoas trazem em si?",
+  "resposta": "Que Deus existe, pois de onde viria esse sentimento se ele não se apoiasse em nada? É mais uma consequência do princípio de que não há efeito sem causa.",
+  "subitens": [],
+  "reflexao": "A semente nunca viu o sol e, mesmo assim, cresce na direção dele. Há coisas que sentimos antes de ter palavras para elas. Hoje, fique em silêncio por um instante e repare no que já estava aí.",
+  "ilustracao": "broto-01"
+}

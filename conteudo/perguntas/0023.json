@@ -1,0 +1,31 @@
+{
+  "id": 23,
+  "ordem": 5,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Qu’est-ce que l’esprit ?",
+    "resposta": "Le principe intelligent de l’univers.",
+    "subitens": [
+      {
+        "pergunta": "Quelle est la nature intime de l’esprit ?",
+        "resposta": "L’esprit n’est pas facile à analyser dans votre langage. Pour vous, ce n’est rien, parce que l’esprit n’est pas une chose palpable ; mais pour nous c’est quelque chose. Sachez-le bien, rien c’est le néant, et le néant n’existe pas."
+      }
+    ]
+  },
+  "pergunta": "O que é o espírito?",
+  "resposta": "O princípio inteligente do universo.",
+  "subitens": [
+    {
+      "letra": "a",
+      "pergunta": "Qual é a natureza íntima do espírito?",
+      "resposta": "O espírito não é fácil de analisar na linguagem de vocês. Para vocês, não é nada, porque o espírito não é uma coisa palpável; mas, para nós, é alguma coisa. Saibam bem: não ser nada é o próprio nada, e o nada não existe."
+    }
+  ],
+  "reflexao": "Um sopro leva as sementes do dente-de-leão para longe. Ninguém vê o vento, mas todos veem o que ele move. Hoje, repare em algo que você não pode tocar e que faz parte do seu dia.",
+  "ilustracao": "vento-01"
+}

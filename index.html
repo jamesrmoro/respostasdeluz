@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Respeita o tamanho de fonte escolhido nos ajustes do Android. Os tamanhos do app usam rem. -->
+    <meta name="text-scale" content="scale" />
+    <title>Respostas de Luz</title>
+    <meta
+      name="description"
+      content="Uma pergunta de O Livro dos Espíritos por dia, com a resposta do livro e uma reflexão curta."
+    />
+    <meta name="theme-color" content="#2A2468" />
+    <meta name="color-scheme" content="only light" />
+    <link rel="icon" href="/icons/icone.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preload" href="/src/estilo/fontes/baloo-2-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/estilo/principal.css" />
+  </head>
+  <body>
+    <!-- Abertura: o símbolo aprovado, com o sol subindo detrás do livro. -->
+    <div id="abertura" aria-hidden="true">
+      <svg viewBox="0 0 512 512">
+        <clipPath id="acima-do-livro">
+          <path d="M0 0H512V304H456C384 286 306 292 256 334C206 292 128 286 56 304H0Z" />
+        </clipPath>
+        <g clip-path="url(#acima-do-livro)">
+          <g class="sol">
+            <circle cx="256" cy="262" r="98" fill="#FFC533" />
+            <path
+              class="raios"
+              d="M256 128V86M338 156 364 123M174 156 148 123M386 230 427 219M126 230 85 219"
+              stroke="#FFC533"
+              stroke-width="30"
+              stroke-linecap="round"
+            />
+          </g>
+        </g>
+        <path
+          d="M256 334C206 292 128 286 56 304V432C128 414 206 420 256 460C306 420 384 414 456 432V304C384 286 306 292 256 334Z"
+          fill="#FFFFFF"
+          stroke="#2A2468"
+          stroke-width="22"
+          stroke-linejoin="round"
+          paint-order="stroke"
+        />
+        <path d="M256 322V472" stroke="#2A2468" stroke-width="16" />
+      </svg>
+      <p>Respostas <span>de Luz</span></p>
+    </div>
+
+    <div class="app">
+      <main id="tela"></main>
+      <nav id="menu" class="menu" aria-label="Menu"></nav>
+    </div>
+    <p id="aviso" class="aviso" role="status"></p>
+
+    <noscript>Para usar o Respostas de Luz, ative o JavaScript do navegador.</noscript>
+    <script type="module" src="/src/principal.ts"></script>
+  </body>
+</html>

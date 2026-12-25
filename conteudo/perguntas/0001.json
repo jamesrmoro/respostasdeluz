@@ -1,0 +1,20 @@
+{
+  "id": 1,
+  "ordem": 1,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Qu’est-ce que Dieu ?",
+    "resposta": "Dieu est l’intelligence suprême, cause première de toutes choses.",
+    "subitens": []
+  },
+  "pergunta": "Que é Deus?",
+  "resposta": "Deus é a inteligência suprema, causa primeira de todas as coisas.",
+  "subitens": [],
+  "reflexao": "Antes de cada estrela, uma causa. Antes de cada pergunta, alguém que a sente nascer. Hoje, repare em algo simples e pense no que veio antes dele.",
+  "ilustracao": "amanhecer-01"
+}

@@ -1,0 +1,187 @@
+/* Topo, sobre o céu */
+.topo {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 4px 8px 0 24px;
+  color: var(--lavanda);
+}
+
+.topo > :first-child {
+  margin-right: auto;
+}
+
+.topo-inicio {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+a.topo-inicio {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 48px;
+  margin-left: -10px;
+  padding-right: 12px;
+  text-decoration: none;
+}
+
+.topo-botao {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--branco);
+}
+
+.ceu :focus-visible {
+  outline-color: var(--luz);
+}
+
+.letra-aa {
+  height: 20px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.letra-niveis {
+  display: flex;
+  gap: 3px;
+}
+
+.letra-niveis i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.35;
+}
+
+.letra-niveis i.cheio {
+  background: var(--luz);
+  opacity: 1;
+}
+
+/* Botões e links */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 52px;
+  padding: 8px 12px;
+  border: 2px solid var(--violeta);
+  border-radius: 26px;
+  background: none;
+  color: var(--violeta);
+  font-size: var(--t-botao);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.botao[aria-pressed='true'],
+.botao.cheio {
+  background: var(--luz);
+}
+
+.botao:active {
+  background: var(--lavanda-clara);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  color: var(--tinta);
+  font-size: var(--t-apoio);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.etiqueta {
+  padding: 3px 10px 1px;
+  border-radius: 20px;
+  background: var(--luz);
+  color: var(--violeta);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Menu inferior */
+.menu {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 6px 4px calc(4px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--lavanda-clara);
+  background: var(--branco);
+}
+
+.menu a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: 56px;
+  color: var(--tinta-suave);
+  font-size: min(0.875rem, 5vw);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.menu span {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 32px;
+  border-radius: 16px;
+}
+
+.menu [aria-current] {
+  color: var(--violeta);
+  font-weight: 800;
+}
+
+.menu [aria-current] span {
+  background: var(--luz);
+}
+
+/* Recado curto, como "Texto copiado" */
+.aviso {
+  position: fixed;
+  bottom: calc(92px + env(safe-area-inset-bottom));
+  left: 50%;
+  z-index: 6;
+  width: max-content;
+  max-width: calc(100vw - 48px);
+  padding: 10px 20px 8px;
+  border-radius: 24px;
+  background: var(--violeta);
+  color: var(--branco);
+  font-weight: 600;
+  text-align: center;
+  transform: translateX(-50%);
+  transition: opacity 0.2s ease;
+}
+
+.aviso:empty {
+  opacity: 0;
+  pointer-events: none;
+}

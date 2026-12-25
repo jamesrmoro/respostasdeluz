@@ -1,0 +1,20 @@
+{
+  "id": 2,
+  "ordem": 2,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Que doit-on entendre par l’infini ?",
+    "resposta": "Ce qui n’a ni commencement ni fin : l’inconnu ; tout ce qui est inconnu est infini.",
+    "subitens": []
+  },
+  "pergunta": "O que devemos entender por infinito?",
+  "resposta": "Aquilo que não tem começo nem fim: o desconhecido. Tudo o que é desconhecido é infinito.",
+  "subitens": [],
+  "reflexao": "Do alto do morro, o mar parece acabar em uma linha. Quem navega até lá encontra mais mar. Hoje, olhe para longe por um minuto e deixe o desconhecido ser do tamanho que é.",
+  "ilustracao": "horizonte-01"
+}

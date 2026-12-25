@@ -1,0 +1,44 @@
+/* Baloo 2 fica no projeto: funciona sem internet e nada é pedido a outro site. */
+@font-face {
+  font-family: 'Baloo 2';
+  src: url('./fontes/baloo-2-latin.woff2') format('woff2');
+  font-weight: 400 800;
+  font-display: block;
+}
+
+:root {
+  /* A pessoa escolhe o tamanho da letra. Títulos já são grandes e crescem menos. */
+  --letra: 1;
+  --letra-titulo: calc(1 + (var(--letra) - 1) * 0.4);
+
+  --t-titulo-curto: calc(2.75rem * var(--letra-titulo));
+  --t-titulo-medio: calc(1.8rem * var(--letra-titulo));
+  --t-titulo-longo: calc(1.5625rem * var(--letra-titulo));
+  --t-resposta: calc(1.3125rem * var(--letra));
+  --t-reflexao: calc(1.1875rem * var(--letra));
+  --t-apoio: calc(1.0625rem * var(--letra));
+  --t-botao: calc(1rem * var(--letra));
+  --t-miudo: calc(0.9375rem * var(--letra));
+}
+
+body {
+  font-family: 'Baloo 2', system-ui, sans-serif;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-weight: 800;
+  line-height: 1.12;
+  text-wrap: balance;
+  /* Só divide palavra que não cabe na linha, com a letra no tamanho máximo. */
+  overflow-wrap: break-word;
+  hyphens: auto;
+  hyphenate-limit-chars: 14 5 5;
+}
