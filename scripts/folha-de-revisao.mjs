@@ -55,7 +55,9 @@ const comportamento = () => {
     }
   })();
   const votos = (dados.votos ??= {});
-  const [contagem, janela, nome, recado] = ['contagem', 'janela', 'nome', 'recado'].map((id) => document.getElementById(id));
+  const [contagem, janela, nome, recado, copiar] = ['contagem', 'janela', 'nome', 'recado', 'copiar'].map((id) =>
+    document.getElementById(id),
+  );
 
   /** 1, 2, 3, 5 vira 1-3, 5. */
   const resumir = (numeros) =>
@@ -83,6 +85,7 @@ const comportamento = () => {
       `Aprovadas: ${resumir(com('sim')) || 'nenhuma ainda'}`,
       ...(mudar.length ? ['Para mudar:', ...mudar] : []),
     ].join('\n');
+    copiar.textContent = 'Copiar';
     document.getElementById('whatsapp').href = `https://wa.me/?text=${encodeURIComponent(recado.value)}`;
   };
 
@@ -111,10 +114,15 @@ const comportamento = () => {
     atualizar();
   });
   document.getElementById('abrir').addEventListener('click', () => janela.showModal());
-  document.getElementById('copiar').addEventListener('click', (evento) => {
-    recado.select();
-    document.execCommand('copy');
-    evento.target.textContent = 'Copiado';
+  document.getElementById('fechar').addEventListener('click', () => janela.close());
+  copiar.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(recado.value);
+    } catch {
+      recado.select();
+      document.execCommand('copy');
+    }
+    copiar.textContent = 'Copiado';
   });
   atualizar();
 };
@@ -141,13 +149,14 @@ await writeFile(
     <li>Leia a reflexão: ela é do app e precisa respeitar o livro.</li>
   </ol>
 </header>
-${pendentes.map(ficha).join('')}
+<main>${pendentes.map(ficha).join('')}
+</main>
 <footer><span id="contagem" role="status"></span><button id="abrir" type="button">Enviar resultado</button></footer>
 <dialog id="janela" aria-labelledby="titulo">
   <h2 id="titulo">Resultado da revisão</h2>
   <input id="nome" placeholder="Seu nome" aria-label="Seu nome" autocomplete="name" />
   <textarea id="recado" rows="7" readonly aria-label="Recado"></textarea>
-  <form method="dialog" class="voto"><a id="whatsapp" target="_blank" rel="noopener">WhatsApp</a><button id="copiar" type="button">Copiar</button><button style="background:none">Fechar</button></form>
+  <div class="voto"><a id="whatsapp" target="_blank" rel="noopener">WhatsApp</a><button id="copiar" type="button">Copiar</button><button id="fechar" type="button" style="background:none">Fechar</button></div>
 </dialog>
 <script>(${comportamento})()</script>
 </html>
