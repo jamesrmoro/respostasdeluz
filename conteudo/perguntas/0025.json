@@ -1,0 +1,31 @@
+{
+  "id": 25,
+  "ordem": 24,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "L’esprit est-il indépendant de la matière, ou n’en est-il qu’une propriété, comme les couleurs sont des propriétés de la lumière et le son une propriété de l’air ?",
+    "resposta": "L’un et l’autre sont distincts ; mais il faut l’union et de l’esprit et de la matière pour intelligenter la matière.",
+    "subitens": [
+      {
+        "pergunta": "Cette union est-elle également nécessaire pour la manifestation de l’esprit ? (Nous entendons ici par esprit le principe de l’intelligence, abstraction faite des individualités désignées sous ce nom.)",
+        "resposta": "Elle est nécessaire pour vous, parce que vous n’êtes pas organisés pour percevoir l’esprit sans la matière ; vos sens ne sont pas faits pour cela."
+      }
+    ]
+  },
+  "pergunta": "O espírito é independente da matéria ou é apenas uma propriedade dela, como as cores são propriedades da luz e o som é uma propriedade do ar?",
+  "resposta": "Um e outra são distintos. Mas é preciso a união do espírito e da matéria para dar inteligência à matéria.",
+  "subitens": [
+    {
+      "letra": "a",
+      "pergunta": "Essa união também é necessária para a manifestação do espírito? (Entendemos aqui por espírito o princípio da inteligência, sem pensar nas individualidades que recebem esse nome.)",
+      "resposta": "Ela é necessária para vocês, porque não são organizados para perceber o espírito sem a matéria. Os seus sentidos não são feitos para isso."
+    }
+  ],
+  "reflexao": "Um violão guardado não canta. Uma melodia sem instrumento também não chega a ninguém. Empreste hoje as suas mãos a uma boa ideia que ainda está só no pensamento.",
+  "ilustracao": "passaros-01"
+}

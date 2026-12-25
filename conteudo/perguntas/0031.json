@@ -1,0 +1,20 @@
+{
+  "id": 31,
+  "ordem": 30,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "D’où viennent les différentes propriétés de la matière ?",
+    "resposta": "Ce sont des modifications que les molécules élémentaires subissent par leur union et dans certaines circonstances.",
+    "subitens": []
+  },
+  "pergunta": "De onde vêm as diferentes propriedades da matéria?",
+  "resposta": "São modificações que as moléculas elementares sofrem pela sua união e em certas circunstâncias.",
+  "subitens": [],
+  "reflexao": "A mesma água é nuvem, chuva, rio e gelo. O que muda é o encontro com o frio, o vento e o calor. Observe hoje como você fica perto de cada pessoa e passe um tempo com quem faz bem a você.",
+  "ilustracao": "chuva-01"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 18,
+  "ordem": 17,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "L’homme pénétrera-t-il un jour le mystère des choses qui lui sont cachées ?",
+    "resposta": "Le voile se lève pour lui à mesure qu’il s’épure ; mais pour comprendre certaines choses, il lui faut des facultés qu’il ne possède pas encore.",
+    "subitens": []
+  },
+  "pergunta": "O homem desvendará, um dia, o mistério das coisas que lhe são ocultas?",
+  "resposta": "O véu se levanta para ele à medida que se purifica. Mas, para compreender certas coisas, precisa de capacidades que ainda não tem.",
+  "subitens": [],
+  "reflexao": "O botão da flor não abre à força. Cada pétala se solta com água, sol e alguns dias. Cuide hoje de uma coisa que está crescendo em você, sem apressar.",
+  "ilustracao": "flor-01"
+}

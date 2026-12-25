@@ -29,6 +29,7 @@ export function conferir(p) {
   const subitens = Array.isArray(p.subitens) ? p.subitens : [];
   exigir(Array.isArray(p.subitens), 'subitens precisa ser uma lista, mesmo vazia');
   exigir(!vazio(p.ilustracao), 'falta ilustracao');
+  exigir((p.original?.subitens?.length ?? 0) === subitens.length, 'o francês e a tradução têm números diferentes de subitens');
 
   const textos = { pergunta: p.pergunta, resposta: p.resposta, reflexao: p.reflexao };
   subitens.forEach((s, i) => {
@@ -54,7 +55,7 @@ export function conferir(p) {
   return problemas;
 }
 
-/** Lê todos os arquivos da pasta, já na ordem do app, com os problemas encontrados. */
+/** Lê todos os arquivos da pasta, já na ordem do app, com os problemas e o arquivo de cada id. */
 export async function lerConteudo(pasta = PASTA) {
   const arquivos = (await readdir(pasta)).filter((nome) => nome.endsWith('.json')).sort();
   const perguntas = [];
@@ -79,7 +80,7 @@ export async function lerConteudo(pasta = PASTA) {
   }
 
   perguntas.sort((a, b) => a.ordem - b.ordem);
-  return { perguntas, problemas };
+  return { perguntas, problemas, arquivos: donos.id };
 }
 
 /**

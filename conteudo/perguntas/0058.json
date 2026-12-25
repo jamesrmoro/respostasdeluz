@@ -1,0 +1,20 @@
+{
+  "id": 58,
+  "ordem": 55,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Les mondes les plus éloignés du soleil sont-ils privés de la lumière et de la chaleur, puisque le soleil ne se montre à eux qu’avec l’apparence d’une étoile ?",
+    "resposta": "Croyez-vous donc qu’il n’y ait pas d’autres sources de lumière et de chaleur que le soleil ; et comptez-vous pour rien l’électricité qui, dans certains mondes, joue un rôle qui vous est inconnu, et bien autrement important que sur la terre ? D’ailleurs, il n’est pas dit que tous les êtres voient de la même manière que vous, et avec des organes conformés comme les vôtres.",
+    "subitens": []
+  },
+  "pergunta": "Os mundos mais afastados do Sol ficam sem luz e sem calor, já que o Sol aparece para eles apenas como uma estrela?",
+  "resposta": "Vocês acreditam, então, que não há outras fontes de luz e de calor além do Sol? E não levam em conta a eletricidade, que, em certos mundos, tem um papel que vocês desconhecem, e muito mais importante do que na Terra? Além disso, nada diz que todos os seres vejam do mesmo modo que vocês, com órgãos formados como os seus.",
+  "subitens": [],
+  "reflexao": "Quando falta luz na rua, alguém acha uma vela e a sala inteira chega mais perto. Uma chama pequena basta para muita gente. Seja hoje essa luz para alguém que está em um dia difícil.",
+  "ilustracao": "farol-01"
+}

@@ -1,0 +1,31 @@
+{
+  "id": 64,
+  "ordem": 60,
+  "parte": 1,
+  "capitulo": 4,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Nous avons vu que l’esprit et la matière sont deux éléments constitutifs de l’univers, le principe vital en forme-t-il un troisième ?",
+    "resposta": "C’est sans doute un des éléments nécessaires à la constitution de l’univers, mais il a lui-même sa source dans la matière universelle modifiée ; c’est un élément pour vous, comme l’oxygène et l’hydrogène qui pourtant ne sont pas des éléments primitifs, car tout cela part d’un même principe.",
+    "subitens": [
+      {
+        "pergunta": "Il semble résulter de là que la vitalité n’a pas son principe dans un agent primitif distinct, mais dans une propriété spéciale de la matière universelle, due à certaines modifications ?",
+        "resposta": "C’est la conséquence de ce que nous avons dit."
+      }
+    ]
+  },
+  "pergunta": "Vimos que o espírito e a matéria são dois elementos constitutivos do universo. O princípio vital forma um terceiro?",
+  "resposta": "É, sem dúvida, um dos elementos necessários à constituição do universo, mas ele mesmo tem a sua fonte na matéria universal modificada. É um elemento para vocês, como o oxigênio e o hidrogênio, que, no entanto, não são elementos primitivos, pois tudo isso parte de um mesmo princípio.",
+  "subitens": [
+    {
+      "letra": "a",
+      "pergunta": "Parece resultar daí que a vitalidade não tem o seu princípio em um agente primitivo distinto, mas em uma propriedade especial da matéria universal, devida a certas modificações?",
+      "resposta": "É a consequência do que dissemos."
+    }
+  ],
+  "reflexao": "Vários riachos descem a mesma serra, cada um com o seu barulho. Lá em cima, a nascente é uma só. Volte hoje, por um instante, a uma fonte sua: uma leitura, um lugar, uma lembrança boa.",
+  "ilustracao": "montanha-01"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 32,
+  "ordem": 31,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "D’après cela, les saveurs, les odeurs, les couleurs, le son, les qualités vénéneuses ou salutaires des corps, ne seraient que les modifications d’une seule et même substance primitive ?",
+    "resposta": "Oui, sans doute, et qui n’existent que par la disposition des organes destinés à les percevoir.",
+    "subitens": []
+  },
+  "pergunta": "Então os sabores, os cheiros, as cores, o som e as qualidades venenosas ou saudáveis dos corpos seriam apenas modificações de uma única substância primitiva?",
+  "resposta": "Sim, sem dúvida, e só existem pela disposição dos órgãos destinados a percebê-las.",
+  "subitens": [],
+  "reflexao": "A abelha vê na flor desenhos que os nossos olhos não alcançam. A flor é a mesma, o olhar é outro. Quando alguém enxergar diferente de você, pergunte como é do lado de lá.",
+  "ilustracao": "flor-01"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 47,
+  "ordem": 46,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "L’espèce humaine se trouvait-elle parmi les éléments organiques contenus dans le globe terrestre ?",
+    "resposta": "Oui, et elle est venue en son temps ; c’est ce qui a fait dire que l’homme avait été formé du limon de la terre.",
+    "subitens": []
+  },
+  "pergunta": "A espécie humana estava entre os elementos orgânicos contidos no globo terrestre?",
+  "resposta": "Sim, e ela veio no seu tempo. É por isso que se disse que o homem tinha sido formado do barro da terra.",
+  "subitens": [],
+  "reflexao": "O pé descalço na terra molhada reconhece alguma coisa antiga. O chão que dá o milho e a mandioca também sustenta a gente. Hoje, pise na grama ou na terra por um instante, sem pressa.",
+  "ilustracao": "trilha-01"
+}

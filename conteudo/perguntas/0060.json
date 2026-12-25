@@ -1,0 +1,20 @@
+{
+  "id": 60,
+  "ordem": 56,
+  "parte": 1,
+  "capitulo": 4,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Est-ce la même force qui unit les éléments de la matière dans les corps organiques et dans les corps inorganiques ?",
+    "resposta": "Oui, la loi d’attraction est la même pour tous.",
+    "subitens": []
+  },
+  "pergunta": "É a mesma força que une os elementos da matéria nos corpos orgânicos e nos corpos inorgânicos?",
+  "resposta": "Sim, a lei de atração é a mesma para todos.",
+  "subitens": [],
+  "reflexao": "A fruta que cai do pé e a lua que gira no céu obedecem à mesma lei. O que está longe também se atrai. Repare hoje no que aproxima você das pessoas e chegue um pouco mais perto.",
+  "ilustracao": "arvore-01"
+}

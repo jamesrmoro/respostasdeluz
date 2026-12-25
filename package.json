@@ -11,6 +11,8 @@
     "dev": "vite",
     "test": "vitest run",
     "conteudo": "node scripts/gerar-conteudo.mjs",
+    "folha": "node scripts/folha-de-revisao.mjs",
+    "aprovar": "node scripts/aprovar.mjs",
     "build": "npm run conteudo && tsc --noEmit && vite build",
     "preview": "vite preview",
     "deploy": "npm run conteudo -- --publicar && npm test && npm run build && npx firebase-tools deploy --only hosting"

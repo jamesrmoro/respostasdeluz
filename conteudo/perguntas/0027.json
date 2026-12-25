@@ -1,0 +1,32 @@
+{
+  "id": 27,
+  "ordem": 26,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "Resposta mais longa das 60. Fala de fluidos elétrico e magnético com a ciência de 1860.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Il y aurait ainsi deux éléments généraux de l’univers : la matière et l’esprit ?",
+    "resposta": "Oui, et par-dessus tout cela Dieu, le créateur, le père de toutes choses ; ces trois choses sont le principe de tout ce qui existe, la trinité universelle. Mais, à l’élément matériel, il faut ajouter le fluide universel qui joue le rôle d’intermédiaire entre l’esprit et la matière proprement dite, trop grossière pour que l’esprit puisse avoir une action sur elle. Quoique, à un certain point de vue, on puisse le ranger dans l’élément matériel, il se distingue par des propriétés spéciales ; s’il était matière positivement, il n’y aurait pas de raison pour que l’esprit ne le fût pas aussi. Il est placé entre l’esprit et la matière ; il est fluide, comme la matière est matière ; susceptible, par ses innombrables combinaisons avec celle-ci, et sous l’action de l’esprit, de produire l’infinie variété des choses dont vous ne connaissez qu’une faible partie. Ce fluide universel, ou primitif, ou élémentaire, étant l’agent que l’esprit emploie, est le principe sans lequel la matière serait en état perpétuel de division, et n’acquerrait jamais les propriétés que la pesanteur lui donne.",
+    "subitens": [
+      {
+        "pergunta": "Ce fluide serait-il celui que nous désignons sous le nom d’électricité ?",
+        "resposta": "Nous avons dit qu’il est susceptible d’innombrables combinaisons ; ce que vous appelez fluide électrique, fluide magnétique, sont des modifications du fluide universel, qui n’est, à proprement parler, qu’une matière plus parfaite, plus subtile, et que l’on peut regarder comme indépendante."
+      }
+    ]
+  },
+  "pergunta": "Haveria, assim, dois elementos gerais no universo: a matéria e o espírito?",
+  "resposta": "Sim, e acima de tudo isso Deus, o criador, o pai de todas as coisas. Os três são o princípio de tudo o que existe, a trindade universal. Mas, ao elemento material, é preciso acrescentar o fluido universal, que faz o papel de intermediário entre o espírito e a matéria propriamente dita, grosseira demais para que o espírito possa agir sobre ela. Embora, de certo ponto de vista, ele possa ser incluído no elemento material, distingue-se por propriedades especiais. Se fosse realmente matéria, não haveria razão para que o espírito também não fosse. Ele está colocado entre o espírito e a matéria. É fluido, como a matéria é matéria, e, pelas suas inúmeras combinações com ela, sob a ação do espírito, pode produzir a infinita variedade das coisas, das quais vocês conhecem apenas uma pequena parte. Esse fluido universal, ou primitivo, ou elementar, por ser o agente que o espírito emprega, é o princípio sem o qual a matéria estaria em perpétuo estado de divisão e nunca adquiriria as propriedades que a gravidade lhe dá.",
+  "subitens": [
+    {
+      "letra": "a",
+      "pergunta": "Esse fluido seria aquele que chamamos de eletricidade?",
+      "resposta": "Dissemos que ele é capaz de inúmeras combinações. O que vocês chamam de fluido elétrico e de fluido magnético são modificações do fluido universal, que é, a rigor, apenas uma matéria mais perfeita, mais sutil, e que podemos considerar independente."
+    }
+  ],
+  "reflexao": "A ponte não é uma margem nem a outra. É ela que deixa as pessoas se encontrarem. Seja ponte hoje: leve um recado, apresente dois amigos, ajude uma conversa a acontecer.",
+  "ilustracao": "rio-01"
+}

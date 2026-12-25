@@ -1,0 +1,20 @@
+{
+  "id": 17,
+  "ordem": 16,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Est-il donné à l’homme de connaître le principe des choses ?",
+    "resposta": "Non, Dieu ne permet pas que tout soit révélé à l’homme ici-bas.",
+    "subitens": []
+  },
+  "pergunta": "É dado ao homem conhecer o princípio das coisas?",
+  "resposta": "Não. Deus não permite que tudo seja revelado ao homem neste mundo.",
+  "subitens": [],
+  "reflexao": "O farol não ilumina o mar inteiro. Mostra só o bastante para o barco chegar. Hoje, dê o próximo passo com a luz que você já tem.",
+  "ilustracao": "farol-01"
+}

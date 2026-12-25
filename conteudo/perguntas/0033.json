@@ -1,0 +1,31 @@
+{
+  "id": 33,
+  "ordem": 32,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "La même matière élémentaire est-elle susceptible de recevoir toutes les modifications et d’acquérir toutes les propriétés ?",
+    "resposta": "Oui, et c’est ce que l’on doit entendre quand nous disons que tout est dans tout.",
+    "subitens": [
+      {
+        "pergunta": "Cette théorie semble donner raison à l’opinion de ceux qui n’admettent dans la matière que deux propriétés essentielles : la force et le mouvement, et qui pensent que toutes les autres propriétés ne sont que des effets secondaires variant selon l’intensité de la force et la direction du mouvement ?",
+        "resposta": "Cette opinion est exacte. Il faut ajouter aussi selon la disposition des molécules, comme tu le vois, par exemple, dans un corps opaque qui peut devenir transparent, et réciproquement."
+      }
+    ]
+  },
+  "pergunta": "A mesma matéria elementar pode receber todas as modificações e adquirir todas as propriedades?",
+  "resposta": "Sim, e é isso que se deve entender quando dizemos que tudo está em tudo.",
+  "subitens": [
+    {
+      "letra": "a",
+      "pergunta": "Essa teoria parece dar razão a quem só admite na matéria duas propriedades essenciais, a força e o movimento, e pensa que todas as outras são apenas efeitos secundários, que variam conforme a intensidade da força e a direção do movimento?",
+      "resposta": "Essa opinião é exata. É preciso acrescentar: também conforme a disposição das moléculas, como você vê, por exemplo, em um corpo opaco que pode se tornar transparente, e o contrário."
+    }
+  ],
+  "reflexao": "Uma semente cabe entre dois dedos e já traz raiz, tronco, sombra e fruto. O grande começa guardado no pequeno. Hoje, faça bem uma tarefa simples, como se nela coubesse o dia inteiro.",
+  "ilustracao": "broto-01"
+}

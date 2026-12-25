@@ -1,0 +1,20 @@
+{
+  "id": 50,
+  "ordem": 49,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "L’espèce humaine a-t-elle commencé par un seul homme ?",
+    "resposta": "Non ; celui que vous appelez Adam ne fut ni le premier, ni le seul qui peupla la terre.",
+    "subitens": []
+  },
+  "pergunta": "A espécie humana começou por um único homem?",
+  "resposta": "Não. Aquele que vocês chamam de Adão não foi nem o primeiro nem o único que povoou a Terra.",
+  "subitens": [],
+  "reflexao": "Um rio grande nasce de muitas águas. Fontes, chuvas e riachos sem nome no mapa chegam juntos ao mar. Lembre-se hoje de alguém que ajudou a fazer a sua história e mande um oi.",
+  "ilustracao": "rio-01"
+}

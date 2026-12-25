@@ -1,0 +1,21 @@
+{
+  "id": 55,
+  "ordem": 52,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "Ideia da doutrina. A ciência atual ainda não encontrou vida fora da Terra.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Tous les globes qui circulent dans l’espace sont-ils habités ?",
+    "resposta": "Oui, et l’homme de la terre est loin d’être, comme il le croit, le premier en intelligence, en bonté et en perfection. Il y a pourtant des hommes qui se croient bien forts, qui s’imaginent que ce petit globe a seul le privilège d’avoir des êtres raisonnables. Orgueil et vanité ! Ils croient que Dieu a créé l’univers pour eux seuls.",
+    "subitens": []
+  },
+  "pergunta": "Todos os globos que circulam no espaço são habitados?",
+  "resposta": "Sim, e o homem da Terra está longe de ser, como acredita, o primeiro em inteligência, em bondade e em perfeição. Há, no entanto, homens que se acham muito fortes e imaginam que só este pequeno globo tem o privilégio de ter seres racionais. Orgulho e vaidade! Acreditam que Deus criou o universo só para eles.",
+  "subitens": [],
+  "reflexao": "À noite, as janelas acesas do bairro parecem estrelas baixas. Atrás de cada uma há alguém jantando, rindo, pensando na vida. Abra espaço hoje para a história de outra pessoa.",
+  "ilustracao": "mundos-01"
+}

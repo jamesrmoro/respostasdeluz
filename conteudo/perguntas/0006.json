@@ -1,0 +1,21 @@
+{
+  "id": 6,
+  "ordem": 6,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "O original diz “vos sauvages” (os selvagens de vocês), termo comum em 1860. A tradução deixa claro que a palavra é de quem pergunta. Confirmar se serve.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Le sentiment intime que nous avons en nous-mêmes de l’existence de Dieu, ne serait-il pas le fait de l’éducation et le produit d’idées acquises ?",
+    "resposta": "Si cela était, pourquoi vos sauvages auraient-ils ce sentiment ?",
+    "subitens": []
+  },
+  "pergunta": "O sentimento íntimo que temos da existência de Deus não seria fruto da educação e de ideias adquiridas?",
+  "resposta": "Se fosse assim, por que os povos que vocês chamam de selvagens teriam esse sentimento?",
+  "subitens": [],
+  "reflexao": "No ninho, o filhote abre o bico antes de aprender qualquer coisa. Há confianças que chegam antes do ensino. Lembre-se hoje de algo que você sempre soube, sem saber quem ensinou.",
+  "ilustracao": "passaros-01"
+}

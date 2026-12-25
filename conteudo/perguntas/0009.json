@@ -1,0 +1,21 @@
+{
+  "id": 9,
+  "ordem": 9,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "A resposta do livro é dura com quem não crê. A reflexão segue só a ideia da obra e do autor.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Où voit-on dans la cause première une intelligence suprême et supérieure à toutes les intelligences ?",
+    "resposta": "Vous avez un proverbe qui dit ceci : À l’œuvre on reconnaît l’ouvrier. Eh bien ! regardez l’œuvre et cherchez l’ouvrier. C’est l’orgueil qui engendre l’incrédulité. L’homme orgueilleux ne veut rien au-dessus de lui, c’est pourquoi il s’appelle esprit fort. Pauvre être, qu’un souffle de Dieu peut abattre !",
+    "subitens": []
+  },
+  "pergunta": "Onde se vê, na causa primeira, uma inteligência suprema e superior a todas as inteligências?",
+  "resposta": "Vocês têm um provérbio que diz: pela obra se reconhece o autor. Pois bem! Olhem a obra e procurem o autor. É o orgulho que gera a incredulidade. O homem orgulhoso não quer nada acima de si, e por isso se chama de espírito forte. Pobre ser, que um sopro de Deus pode derrubar!",
+  "subitens": [],
+  "reflexao": "Uma casa com a luz acesa conta que há alguém ali. O café passado e a cadeira puxada falam de quem cuidou. Hoje, olhe para algo bem feito e agradeça a quem fez, mesmo sem saber o nome.",
+  "ilustracao": "casa-01"
+}

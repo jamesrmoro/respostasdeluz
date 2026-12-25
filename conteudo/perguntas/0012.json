@@ -1,0 +1,20 @@
+{
+  "id": 12,
+  "ordem": 12,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Si nous ne pouvons comprendre la nature intime de Dieu, pouvons-nous avoir une idée de quelques-unes de ses perfections ?",
+    "resposta": "Oui, de quelques-unes. L’homme les comprend mieux à mesure qu’il s’élève au-dessus de la matière ; il les entrevoit par la pensée.",
+    "subitens": []
+  },
+  "pergunta": "Se não podemos compreender a natureza íntima de Deus, podemos ter uma ideia de algumas das suas perfeições?",
+  "resposta": "Sim, de algumas. O homem as compreende melhor à medida que se eleva acima da matéria. Ele as entrevê pelo pensamento.",
+  "subitens": [],
+  "reflexao": "Da rua, a gente vê a esquina. Do alto do morro, vê o bairro inteiro e a estrada que segue. Antes de decidir algo hoje, suba um pouco em pensamento e olhe de novo.",
+  "ilustracao": "trilha-01"
+}

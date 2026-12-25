@@ -1,0 +1,20 @@
+{
+  "id": 21,
+  "ordem": 20,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "La matière est-elle de toute éternité comme Dieu, ou bien a-t-elle été créée par lui dans un temps quelconque ?",
+    "resposta": "Dieu seul le sait. Cependant, il est une chose que votre raison doit vous indiquer, c’est que Dieu, type d’amour et de charité, n’a jamais été inactif. Quelque éloigné que vous puissiez vous représenter le début de son action, pouvez-vous le comprendre une seconde dans l’oisiveté ?",
+    "subitens": []
+  },
+  "pergunta": "A matéria existe desde toda a eternidade, como Deus, ou foi criada por ele em algum momento?",
+  "resposta": "Só Deus sabe. Há, porém, uma coisa que a razão deve indicar a vocês: Deus, modelo de amor e de caridade, nunca esteve inativo. Por mais distante que vocês possam imaginar o início da sua ação, conseguem concebê-lo ocioso por um segundo?",
+  "subitens": [],
+  "reflexao": "Enquanto a cidade dorme, o padeiro já acendeu o forno. Muito cuidado acontece sem que ninguém veja. Hoje, faça um gesto de carinho em silêncio, sem esperar nada em troca.",
+  "ilustracao": "amanhecer-01"
+}

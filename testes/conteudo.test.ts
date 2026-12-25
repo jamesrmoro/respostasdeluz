@@ -16,8 +16,13 @@ describe('conteudo/', () => {
     expect(perguntas.length).toBeGreaterThan(0);
   });
 
+  it('a sequência não tem buracos e segue a ordem do livro', () => {
+    expect(perguntas.map((p) => p.ordem)).toEqual(perguntas.map((_, i) => i + 1));
+    expect(perguntas.map((p) => p.id)).toEqual(perguntas.map((p) => p.id).sort((a, b) => a - b));
+  });
+
   it('rascunho nunca vai para a publicação', () => {
-    const publicado = paraOApp([aprovada, { ...exemplo, situacao: 'rascunho' }]);
+    const publicado = paraOApp([aprovada, { ...exemplo, situacao: 'rascunho', nota: 'rascunho' }]);
     expect(publicado.perguntas).toHaveLength(1);
     expect(JSON.stringify(publicado)).not.toContain('rascunho');
   });

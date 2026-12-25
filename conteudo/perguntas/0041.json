@@ -1,0 +1,20 @@
+{
+  "id": 41,
+  "ordem": 40,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Un monde complètement formé peut-il disparaître, et la matière qui le compose disséminée de nouveau dans l’espace ?",
+    "resposta": "Oui, Dieu renouvelle les mondes comme il renouvelle les êtres vivants.",
+    "subitens": []
+  },
+  "pergunta": "Um mundo completamente formado pode desaparecer, e a matéria que o compõe se espalhar de novo no espaço?",
+  "resposta": "Sim, Deus renova os mundos como renova os seres vivos.",
+  "subitens": [],
+  "reflexao": "As folhas secas caem e viram alimento para a raiz. Meses depois, a árvore está verde de novo. Hoje, deixe ir uma coisa que já cumpriu o seu tempo.",
+  "ilustracao": "arvore-01"
+}

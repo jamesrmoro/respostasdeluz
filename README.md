@@ -31,6 +31,8 @@ npm test
 
 ## Publicar
 
+Antes, aprove ao menos uma pergunta. O passo a passo está em `conteudo/LEIA-ME.md`.
+
 1. Crie o projeto no Firebase e ponha o nome dele em `.firebaserc`.
 2. Só na primeira vez, entre na conta com `npx firebase-tools login`.
 3. Publique:
@@ -47,7 +49,7 @@ O comando confere o conteúdo, roda os testes, gera a pasta `dist/` e envia. Se 
 | --- | --- |
 | `conteudo/` | Francês, traduções e revisão. Não vai para a hospedagem. Veja `conteudo/LEIA-ME.md`. |
 | `public/` | Ícones, manifest e as perguntas aprovadas. |
-| `scripts/` | Regras do conteúdo e geração de `public/data/perguntas.json`. |
+| `scripts/` | Regras do conteúdo, folha de revisão, aprovação e geração de `public/data/perguntas.json`. |
 | `src/telas/` | As telas. |
 | `src/dados/` | Pergunta do dia, favoritas e tamanho da letra. |
 | `src/estilo/` | Cores, tipografia, ícones e ilustrações. |

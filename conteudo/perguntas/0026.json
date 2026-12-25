@@ -1,0 +1,20 @@
+{
+  "id": 26,
+  "ordem": 25,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Peut-on concevoir l’esprit sans la matière et la matière sans l’esprit ?",
+    "resposta": "On le peut, sans doute, par la pensée.",
+    "subitens": []
+  },
+  "pergunta": "É possível conceber o espírito sem a matéria e a matéria sem o espírito?",
+  "resposta": "Sem dúvida, pelo pensamento.",
+  "subitens": [],
+  "reflexao": "Feche os olhos e pense em uma rosa. Dá para sentir o perfume, e não há rosa nenhuma por perto. O pensamento vai longe sem sair do lugar. Leve o seu, hoje, até alguém de quem você gosta.",
+  "ilustracao": "flor-01"
+}

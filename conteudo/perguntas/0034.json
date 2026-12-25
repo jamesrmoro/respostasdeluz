@@ -1,0 +1,31 @@
+{
+  "id": 34,
+  "ordem": 33,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Les molécules ont-elles une forme déterminée ?",
+    "resposta": "Sans doute, les molécules ont une forme, mais qui n’est pas appréciable pour vous.",
+    "subitens": [
+      {
+        "pergunta": "Cette forme est-elle constante ou variable ?",
+        "resposta": "Constante pour les molécules élémentaires primitives, mais variable pour les molécules secondaires qui ne sont elles-mêmes que des agglomérations des premières ; car ce que vous appelez molécule est encore loin de la molécule élémentaire."
+      }
+    ]
+  },
+  "pergunta": "As moléculas têm uma forma determinada?",
+  "resposta": "Sem dúvida, as moléculas têm uma forma, mas vocês não conseguem percebê-la.",
+  "subitens": [
+    {
+      "letra": "a",
+      "pergunta": "Essa forma é constante ou variável?",
+      "resposta": "Constante para as moléculas elementares primitivas, mas variável para as moléculas secundárias, que são apenas aglomerações das primeiras. Pois o que vocês chamam de molécula ainda está longe da molécula elementar."
+    }
+  ],
+  "reflexao": "De longe, a praia é uma faixa clara. De perto, são milhões de grãos, cada um com o seu contorno. Olhe hoje com atenção para uma pessoa que você costuma ver só de passagem.",
+  "ilustracao": "horizonte-01"
+}

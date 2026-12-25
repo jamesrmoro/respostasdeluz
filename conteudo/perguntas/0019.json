@@ -1,0 +1,20 @@
+{
+  "id": 19,
+  "ordem": 18,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "L’homme ne peut-il pas, par les investigations de la science, pénétrer quelques-uns des secrets de la nature ?",
+    "resposta": "La science lui a été donnée pour son avancement en toutes choses, mais il ne peut dépasser les limites fixées par Dieu.",
+    "subitens": []
+  },
+  "pergunta": "O homem não pode, pelas pesquisas da ciência, desvendar alguns dos segredos da natureza?",
+  "resposta": "A ciência lhe foi dada para o seu progresso em todas as coisas, mas ele não pode ultrapassar os limites fixados por Deus.",
+  "subitens": [],
+  "reflexao": "Com uma lente simples, uma gota d’água vira um mundo cheio de movimento. Estudar é um jeito de chegar perto. Que tal aprender hoje uma coisa nova sobre algo que você vê todos os dias?",
+  "ilustracao": "chuva-01"
+}

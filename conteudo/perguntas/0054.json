@@ -1,0 +1,21 @@
+{
+  "id": 54,
+  "ordem": 51,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "A 52 e a 53, sobre raças, ficaram de fora até a revisão. Conferir se a 54 se entende sem elas.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Si l’espèce humaine ne procède pas d’un seul, les hommes doivent-ils cesser pour cela de se regarder comme frères ?",
+    "resposta": "Tous les hommes sont frères en Dieu, parce qu’ils sont animés par l’esprit et qu’ils tendent au même but. Vous voulez toujours prendre les mots à la lettre.",
+    "subitens": []
+  },
+  "pergunta": "Se a espécie humana não vem de um só, os homens devem, por isso, deixar de se ver como irmãos?",
+  "resposta": "Todos os homens são irmãos em Deus, porque são animados pelo espírito e tendem ao mesmo fim. Vocês querem sempre tomar as palavras ao pé da letra.",
+  "subitens": [],
+  "reflexao": "No fim da tarde, pássaros de muitos lugares dormem na mesma árvore. Sempre cabe mais um no galho. Dê hoje um bom dia de verdade a alguém que você só costuma ver passar.",
+  "ilustracao": "passaros-01"
+}

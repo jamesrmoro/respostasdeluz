@@ -1,0 +1,20 @@
+{
+  "id": 43,
+  "ordem": 42,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Quand la terre a-t-elle commencé à être peuplée ?",
+    "resposta": "Au commencement tout était chaos ; les éléments étaient confondus. Peu à peu, chaque chose a pris sa place ; alors ont paru les êtres vivants appropriés à l’état du globe.",
+    "subitens": []
+  },
+  "pergunta": "Quando a Terra começou a ser povoada?",
+  "resposta": "No começo, tudo era caos. Os elementos estavam misturados. Pouco a pouco, cada coisa tomou o seu lugar. Então apareceram os seres vivos apropriados ao estado do globo.",
+  "subitens": [],
+  "reflexao": "Depois da enxurrada, o rio corre turvo. Aos poucos, a areia desce, a água clareia e os peixes voltam. Se algo estiver confuso hoje, arrume uma coisa só e dê tempo às outras.",
+  "ilustracao": "rio-01"
+}

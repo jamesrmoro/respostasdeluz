@@ -1,0 +1,21 @@
+{
+  "id": 8,
+  "ordem": 8,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "A resposta do livro é dura com quem pensa diferente. A reflexão não entra nesse debate.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Que penser de l’opinion qui attribue la formation première à une combinaison fortuite de la matière, autrement dit au hasard ?",
+    "resposta": "Autre absurdité ! Quel homme de bon sens peut regarder le hasard comme un être intelligent ? Et puis qu’est-ce que le hasard ? Rien.",
+    "subitens": []
+  },
+  "pergunta": "O que pensar da opinião que atribui a formação primeira a uma combinação fortuita da matéria, ou seja, ao acaso?",
+  "resposta": "Outro absurdo! Que homem de bom senso pode considerar o acaso um ser inteligente? E, afinal, o que é o acaso? Nada.",
+  "subitens": [],
+  "reflexao": "Uma flor pequena abre as pétalas todas do mesmo tamanho, no mesmo dia. Cabe muita ordem na palma da mão. Hoje, olhe uma de perto e conte o que nela se repete.",
+  "ilustracao": "flor-01"
+}

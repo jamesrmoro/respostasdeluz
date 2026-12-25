@@ -1,0 +1,20 @@
+{
+  "id": 56,
+  "ordem": 53,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "La constitution physique des différents globes est-elle la même ?",
+    "resposta": "Non ; ils ne se ressemblent nullement.",
+    "subitens": []
+  },
+  "pergunta": "A constituição física dos diferentes globos é a mesma?",
+  "resposta": "Não. Eles não se parecem de modo algum.",
+  "subitens": [],
+  "reflexao": "No mesmo canteiro, nenhuma flor é igual à outra. Cada uma abriu no seu ritmo e do seu jeito. Hoje, note uma diferença em alguém querido e agradeça por ela.",
+  "ilustracao": "flor-01"
+}

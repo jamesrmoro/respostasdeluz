@@ -1,0 +1,20 @@
+{
+  "id": 24,
+  "ordem": 23,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "L’esprit est-il synonyme de l’intelligence ?",
+    "resposta": "L’intelligence est un attribut essentiel de l’esprit ; mais l’un et l’autre se confondent dans un principe commun, de sorte que pour vous c’est une même chose.",
+    "subitens": []
+  },
+  "pergunta": "Espírito é sinônimo de inteligência?",
+  "resposta": "A inteligência é um atributo essencial do espírito. Mas uma e outro se confundem em um princípio comum, de modo que, para vocês, são a mesma coisa.",
+  "subitens": [],
+  "reflexao": "O broto procura o sol com o corpo inteiro. Nele, sentir e crescer são um gesto só. Junte hoje o que você pensa com o que você faz, em uma atitude simples.",
+  "ilustracao": "broto-01"
+}

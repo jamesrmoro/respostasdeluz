@@ -1,0 +1,21 @@
+{
+  "id": 48,
+  "ordem": 47,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "A ciência atual estima essas datas com fósseis e métodos de datação. Decidir se a pergunta entra.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Pouvons-nous connaître l’époque de l’apparition de l’homme et des autres êtres vivants sur la terre ?",
+    "resposta": "Non, tous vos calculs sont des chimères.",
+    "subitens": []
+  },
+  "pergunta": "Podemos conhecer a época em que o homem e os outros seres vivos apareceram na Terra?",
+  "resposta": "Não, todos os cálculos de vocês são fantasias.",
+  "subitens": [],
+  "reflexao": "No quintal da avó, ninguém sabe ao certo a idade da mangueira. Isso nunca estragou um domingo à sombra dela. Aproveite hoje algo bom sem precisar explicar tudo.",
+  "ilustracao": "arvore-01"
+}

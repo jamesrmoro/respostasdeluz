@@ -1,0 +1,20 @@
+{
+  "id": 39,
+  "ordem": 38,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Pouvons-nous connaître le mode de la formation des mondes ?",
+    "resposta": "Tout ce que l’on peut dire, et ce que vous pouvez comprendre, c’est que les mondes se forment par la condensation de la matière disséminée dans l’espace.",
+    "subitens": []
+  },
+  "pergunta": "Podemos conhecer o modo como os mundos se formam?",
+  "resposta": "Tudo o que se pode dizer, e o que vocês podem compreender, é que os mundos se formam pela condensação da matéria espalhada no espaço.",
+  "subitens": [],
+  "reflexao": "Primeiro é só vapor no vidro da janela. Depois as gotas se procuram, se juntam e escorrem. Reúna hoje algo que está espalhado: um plano, uma gaveta, uma conversa.",
+  "ilustracao": "chuva-01"
+}

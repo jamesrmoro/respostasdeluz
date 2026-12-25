@@ -1,0 +1,21 @@
+{
+  "id": 20,
+  "ordem": 19,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "A reflexão fala de silêncio e atenção, sem prometer nenhum tipo de contato.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "En dehors des investigations de la science, est-il donné à l’homme de recevoir des communications d’un ordre plus élevé sur ce qui échappe au témoignage de ses sens ?",
+    "resposta": "Oui, si Dieu le juge utile, il peut révéler ce que la science ne peut apprendre.",
+    "subitens": []
+  },
+  "pergunta": "Além das pesquisas da ciência, é dado ao homem receber comunicações de uma ordem mais elevada sobre o que escapa aos seus sentidos?",
+  "resposta": "Sim. Se Deus julgar útil, pode revelar o que a ciência não pode ensinar.",
+  "subitens": [],
+  "reflexao": "Um passarinho pousa na janela quando a casa fica quieta. Não adianta chamar, só deixar espaço. Reserve cinco minutos hoje, sem tela e sem pressa.",
+  "ilustracao": "passaros-01"
+}

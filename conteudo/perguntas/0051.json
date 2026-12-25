@@ -1,0 +1,21 @@
+{
+  "id": 51,
+  "ordem": 50,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "A data segue a cronologia religiosa usada na época. No livro, um comentário de Kardec vem logo depois. Decidir se a pergunta entra sem ele.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Pouvons-nous savoir à quelle époque vivait Adam ?",
+    "resposta": "À peu près à celle que vous lui assignez ; environ 4000 ans avant le Christ.",
+    "subitens": []
+  },
+  "pergunta": "Podemos saber em que época viveu Adão?",
+  "resposta": "Mais ou menos naquela que vocês atribuem a ele, cerca de 4 mil anos antes de Cristo.",
+  "subitens": [],
+  "reflexao": "Em um álbum antigo há rostos que ninguém sabe mais de quem são. Mesmo assim, algum jeito deles continua na família. Hoje, peça a alguém mais velho que conte uma história.",
+  "ilustracao": "amanhecer-01"
+}

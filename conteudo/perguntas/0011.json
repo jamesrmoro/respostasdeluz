@@ -1,0 +1,20 @@
+{
+  "id": 11,
+  "ordem": 11,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Sera-t-il un jour donné à l’homme de comprendre le mystère de la Divinité ?",
+    "resposta": "Quand son esprit ne sera plus obscurci par la matière et que, par sa perfection, il se sera rapproché de lui, alors il le verra et il le comprendra.",
+    "subitens": []
+  },
+  "pergunta": "Será dado ao homem, um dia, compreender o mistério da Divindade?",
+  "resposta": "Quando o seu espírito não estiver mais obscurecido pela matéria e, pela sua perfeição, ele tiver se aproximado de Deus, então o verá e o compreenderá.",
+  "subitens": [],
+  "reflexao": "De manhã, a neblina esconde a montanha, que não saiu do lugar. O sol sobe, o ar clareia e o contorno aparece aos poucos. Tenha paciência, hoje, com o que ainda está encoberto.",
+  "ilustracao": "montanha-01"
+}

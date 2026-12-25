@@ -1,0 +1,20 @@
+{
+  "id": 36,
+  "ordem": 35,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Le vide absolu existe-t-il quelque part dans l’espace universel ?",
+    "resposta": "Non, rien n’est vide ; ce qui est vide pour toi est occupé par une matière qui échappe à tes sens et à tes instruments.",
+    "subitens": []
+  },
+  "pergunta": "O vazio absoluto existe em alguma parte do espaço universal?",
+  "resposta": "Não, nada é vazio. O que é vazio para você está ocupado por uma matéria que escapa aos seus sentidos e aos seus instrumentos.",
+  "subitens": [],
+  "reflexao": "O quarto parece vazio até o sol entrar pela fresta. Aí aparecem mil pontinhos dançando no ar. Diante de um silêncio, hoje, espere um pouco antes de achar que não há nada ali.",
+  "ilustracao": "casa-01"
+}

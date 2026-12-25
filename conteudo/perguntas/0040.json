@@ -1,0 +1,21 @@
+{
+  "id": 40,
+  "ordem": 39,
+  "parte": 1,
+  "capitulo": 3,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "“Como se pensa agora” é 1860. A ciência atual descreve os cometas como corpos de gelo e poeira, não como mundos em formação.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Les comètes seraient-elles, comme on le pense maintenant, un commencement de condensation de la matière et des mondes en voie de formation ?",
+    "resposta": "Cela est exact ; mais ce qui est absurde, c’est de croire à leur influence. Je veux dire cette influence qu’on leur attribue vulgairement ; car tous les corps célestes ont leur part d’influence dans certains phénomènes physiques.",
+    "subitens": []
+  },
+  "pergunta": "Os cometas seriam, como se pensa agora, um começo de condensação da matéria e mundos em formação?",
+  "resposta": "Isso é exato. O absurdo é acreditar na influência deles. Quero dizer, naquela influência que popularmente lhes atribuem, pois todos os corpos celestes têm a sua parte de influência em certos fenômenos físicos.",
+  "subitens": [],
+  "reflexao": "Por muito tempo, um risco de luz no céu foi motivo de medo. Depois vieram a observação e a calma. Escolha hoje um receio antigo e olhe para ele com mais atenção e menos susto.",
+  "ilustracao": "mundos-01"
+}

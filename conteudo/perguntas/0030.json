@@ -1,0 +1,20 @@
+{
+  "id": 30,
+  "ordem": 29,
+  "parte": 1,
+  "capitulo": 2,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "La matière est-elle formée d’un seul ou de plusieurs éléments ?",
+    "resposta": "Un seul élément primitif. Les corps que vous regardez comme des corps simples ne sont pas de véritables éléments, mais des transformations de la matière primitive.",
+    "subitens": []
+  },
+  "pergunta": "A matéria é formada de um só elemento ou de vários?",
+  "resposta": "De um só elemento primitivo. Os corpos que vocês consideram simples não são verdadeiros elementos, mas transformações da matéria primitiva.",
+  "subitens": [],
+  "reflexao": "Da mesma terra saem o limão azedo e a manga doce. A origem é uma só, e a mesa fica variada. Repare hoje no que você tem em comum com alguém bem diferente.",
+  "ilustracao": "arvore-01"
+}

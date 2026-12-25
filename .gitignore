@@ -1,5 +1,6 @@
 node_modules/
 dist/
+conteudo/folha-de-revisao.html
 .firebase/
 *.log
 *.local

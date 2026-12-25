@@ -1,0 +1,20 @@
+{
+  "id": 10,
+  "ordem": 10,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "L’homme peut-il comprendre la nature intime de Dieu ?",
+    "resposta": "Non ; c’est un sens qui lui manque.",
+    "subitens": []
+  },
+  "pergunta": "O homem pode compreender a natureza íntima de Deus?",
+  "resposta": "Não. É um sentido que lhe falta.",
+  "subitens": [],
+  "reflexao": "Quem mora na cidade grande quase não vê estrelas. Elas continuam lá, inteiras, acima das lâmpadas. Aceite hoje, com calma, uma coisa que você ainda não alcança.",
+  "ilustracao": "mundos-01"
+}

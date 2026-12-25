@@ -1,0 +1,20 @@
+{
+  "id": 3,
+  "ordem": 3,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Pourrait-on dire que Dieu est l’infini ?",
+    "resposta": "Définition incomplète. Pauvreté de la langue des hommes qui est insuffisante pour définir les choses qui sont au-dessus de leur intelligence.",
+    "subitens": []
+  },
+  "pergunta": "Poderíamos dizer que Deus é o infinito?",
+  "resposta": "Definição incompleta. A linguagem dos homens é pobre e não basta para definir as coisas que estão acima da sua inteligência.",
+  "subitens": [],
+  "reflexao": "Tente explicar o cheiro da chuva para quem nunca o sentiu. As palavras chegam perto e param. Hoje, diante de algo bonito, deixe a frase pela metade e fique com o que sentiu.",
+  "ilustracao": "chuva-01"
+}

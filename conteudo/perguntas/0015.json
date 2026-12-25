@@ -1,0 +1,21 @@
+{
+  "id": 15,
+  "ordem": 15,
+  "parte": 1,
+  "capitulo": 1,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "nota": "A resposta critica o panteísmo, que faz parte de outras tradições. A reflexão fala só de humildade. Decidir se a pergunta entra.",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Que penser de l’opinion d’après laquelle tous les corps de la nature, tous les êtres, tous les globes de l’univers seraient des parties de la Divinité et constitueraient, par leur ensemble, la Divinité elle-même ; autrement dit de la doctrine panthéiste ?",
+    "resposta": "L’homme ne pouvant se faire Dieu, veut tout au moins être une partie de Dieu.",
+    "subitens": []
+  },
+  "pergunta": "O que pensar da opinião de que todos os corpos da natureza, todos os seres e todos os globos do universo seriam partes da Divindade e, juntos, formariam a própria Divindade, ou seja, da doutrina panteísta?",
+  "resposta": "Como o homem não pode se fazer Deus, quer ao menos ser uma parte de Deus.",
+  "subitens": [],
+  "reflexao": "Perto de uma árvore antiga, a gente se sente pequeno, e isso descansa. A sombra é de quem chega. Hoje, faça algo bem feito sem contar para ninguém.",
+  "ilustracao": "arvore-01"
+}

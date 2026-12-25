@@ -1,0 +1,20 @@
+{
+  "id": 61,
+  "ordem": 57,
+  "parte": 1,
+  "capitulo": 4,
+  "situacao": "rascunho",
+  "revisadoPor": "",
+  "original": {
+    "fonte": "2ª edição, Paris, Didier, 1860",
+    "conferido": false,
+    "pergunta": "Y a-t-il une différence entre la matière des corps organiques et celle des corps inorganiques ?",
+    "resposta": "C’est toujours la même matière, mais dans les corps organiques elle est animalisée.",
+    "subitens": []
+  },
+  "pergunta": "Há diferença entre a matéria dos corpos orgânicos e a dos corpos inorgânicos?",
+  "resposta": "É sempre a mesma matéria, mas, nos corpos orgânicos, ela é animalizada.",
+  "subitens": [],
+  "reflexao": "O joão-de-barro faz a casa com o mesmo barro do caminho. O que muda é o cuidado de quem mexe nele. Pegue hoje uma coisa comum e dê a ela um uso bonito.",
+  "ilustracao": "passaros-01"
+}
