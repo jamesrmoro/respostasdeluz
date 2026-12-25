@@ -10,18 +10,20 @@ import { lerConteudo } from './regras-conteudo.mjs';
 
 const raiz = new URL('../', import.meta.url);
 const DESTINO = fileURLToPath(new URL('conteudo/folha-de-revisao.html', raiz));
-const LIVRO = 'https://fr.wikisource.org/wiki/Le_Livre_des_Esprits/Texte_entier';
+const LIVRO = 'https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeIndex.pdf';
 
 const html = (texto) => texto.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 const fala = ({ pergunta, resposta }) => `<p><strong>${html(pergunta)}</strong></p><p>${html(resposta)}</p>`;
 const textos = (p) => [p, ...p.subitens].map(fala).join('');
+const linkDaPagina = ({ pagina, imagem }) =>
+  imagem ? ` <a href="${html(imagem)}" target="_blank" rel="noopener">página ${pagina}</a>` : '';
 
 const ficha = (p) => `
 <article data-id="${p.id}">
   <h2>${p.id} <small>Parte ${p.parte}, capítulo ${p.capitulo}</small></h2>
   ${p.nota ? `<p class="nota"><strong>Atenção.</strong> ${html(p.nota)}</p>` : ''}
   <div class="lado">
-    <section lang="fr"><h3 lang="pt-BR">Francês</h3>${textos(p.original)}</section>
+    <section lang="fr"><h3 lang="pt-BR">Francês${linkDaPagina(p.original)}</h3>${textos(p.original)}</section>
     <section><h3>Tradução</h3>${textos(p)}</section>
   </div>
   <section class="reflexao"><h3>Reflexão do app</h3><p>${html(p.reflexao)}</p></section>
@@ -36,7 +38,7 @@ const estilo = `
 *{box-sizing:border-box}body{margin:0;background:#fffbf2;color:#2a2468;font:500 1.0625rem/1.5 'Baloo 2',sans-serif;padding-bottom:110px}
 header,article{max-width:900px;margin:0 auto;padding:24px 20px}header{background:#2a2468;color:#fff;max-width:none}header>*{max-width:860px;margin-inline:auto}
 h1{font-size:1.875rem;line-height:1.1}h1 span{color:#ffc533}h1,h2,h3,p{margin-block:0}header p,header ol{margin-block:12px 0;color:#cfcbf2}header a{color:#ffc533}ol{padding-left:22px}
-article{border-top:3px solid #eceafb}h2{font-size:1.75rem;line-height:1.2}h2 small{font-size:1rem;color:#5b5596;font-weight:600}h3{margin-top:16px;font-size:.9375rem;color:#5b5596}
+article{border-top:3px solid #eceafb}h2{font-size:1.75rem;line-height:1.2}h2 small{font-size:1rem;color:#5b5596;font-weight:600}h3{margin-top:16px;font-size:.9375rem;color:#5b5596}h3 a{display:inline-block;margin:-12px 0;padding:12px 10px;color:inherit}
 .lado{display:grid;gap:0 32px}@media(min-width:720px){.lado{grid-template-columns:1fr 1fr}}section p+p{margin-top:4px}section p+p+p{margin-top:14px}section p+p+p+p{margin-top:4px}[lang=fr]{color:#5b5596}
 .nota{margin-top:12px;padding:10px 14px;border-left:5px solid #ffc533;background:#fff3cf}.reflexao{margin-top:16px;padding:2px 18px 16px;border-radius:20px;background:#eceafb}
 .voto{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}label,button,.voto a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 14px;border:2px solid #2a2468;border-radius:24px;background:none;color:inherit;font:700 1.0625rem 'Baloo 2',sans-serif;cursor:pointer;text-decoration:none}
@@ -144,7 +146,7 @@ await writeFile(
   <h1>Respostas <span>de Luz</span></h1>
   <p>Folha de revisão, com ${pendentes.length} perguntas em rascunho. Nenhuma aparece no app antes da sua aprovação.</p>
   <ol>
-    <li>Compare o francês com o <a href="${LIVRO}" target="_blank" rel="noopener">livro de 1860</a>, palavra por palavra. Na dúvida, vale a imagem da página.</li>
+    <li>O francês já foi comparado, por IA, com o <a href="${LIVRO}" target="_blank" rel="noopener">livro de 1860</a>. Para conferir uma pergunta, toque em “página”, ao lado do francês.</li>
     <li>Leia a tradução: ela precisa dizer o mesmo que o francês, sem ideia a mais.</li>
     <li>Leia a reflexão: ela é do app e precisa respeitar o livro.</li>
   </ol>

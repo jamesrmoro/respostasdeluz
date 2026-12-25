@@ -8,8 +8,10 @@
   "nota": "“Como se pensa agora” é 1860. A ciência atual descreve os cometas como corpos de gelo e poeira, não como mundos em formação.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
-    "pergunta": "Les comètes seraient-elles, comme on le pense maintenant, un commencement de condensation de la matière et des mondes en voie de formation ?",
+    "pagina": 17,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=2",
+    "conferido": true,
+    "pergunta": "Les comètes seraient-elles, comme on le pense maintenant, un commencement de condensation de la matière, et des mondes en voie de formation ?",
     "resposta": "Cela est exact ; mais ce qui est absurde, c’est de croire à leur influence. Je veux dire cette influence qu’on leur attribue vulgairement ; car tous les corps célestes ont leur part d’influence dans certains phénomènes physiques.",
     "subitens": []
   },

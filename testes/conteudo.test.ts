@@ -39,6 +39,7 @@ describe('regras de escrita', () => {
     expect(conferir(aprovada)).toEqual([]);
     expect(conferir({ ...aprovada, revisadoPor: '' })).toHaveLength(1);
     expect(conferir({ ...aprovada, original: { conferido: false } })).toHaveLength(1);
+    expect(conferir({ ...aprovada, original: { ...aprovada.original, pagina: undefined } })).toHaveLength(1);
   });
 
   it('reflexão tem de 2 a 4 frases e até 300 caracteres', () => {

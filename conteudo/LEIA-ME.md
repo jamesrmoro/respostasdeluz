@@ -20,13 +20,13 @@ npm run folha
 npm run aprovar -- "Nome de quem revisou" 1 2 4-9
 ```
 
-Aprovar quer dizer três coisas: o francês foi comparado com a edição antiga, a tradução é fiel e a reflexão respeita o livro.
+Aprovar quer dizer que uma pessoa leu a tradução ao lado do francês, leu a reflexão e concorda com as duas.
 Para voltar atrás, use `npm run aprovar -- --desfazer 4`.
 
 ## Como preparar uma pergunta
 
 1. Copie um arquivo de `perguntas/` e troque os textos. `id` é o número no livro e `ordem` é a posição na sequência do app.
-2. Em `original`, escreva o francês da edição antiga.
+2. Em `original`, escreva o francês do livro de 1860, com o número da página e o link da imagem. Depois de comparar com a página, marque `conferido` como `true`. Sem isso, a pergunta não pode ser aprovada.
 3. Traduza direto do francês, sem copiar tradução pronta e sem acrescentar ideias.
 4. Escreva a reflexão: de 2 a 4 frases, até 300 caracteres, imagem concreta e um convite no fim.
 5. Se houver algo delicado, avise quem revisa no campo `nota`. Ele aparece na folha e não vai para o app.
@@ -49,15 +49,15 @@ Ilustrações prontas: `amanhecer-01`, `arvore-01`, `broto-01`, `casa-01`, `chuv
 
 ## Fonte
 
-Provisória: *Le Livre des Esprits*, 2ª edição, Paris, Didier, 1860, com as páginas digitalizadas no
-[Wikisource em francês](https://fr.wikisource.org/wiki/Le_Livre_des_Esprits/Texte_entier).
+*Le Livre des Esprits*, 2ª edição, Paris, Didier, 1860. O livro inteiro está digitalizado na
+[Bíblia do Caminho](https://bibliadocaminho.com/ocaminho/TKF/Lde/LdeIndex.html), nos links "Pdf-1860", e a
+[folha de rosto](https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeIndex.pdf) confirma a edição.
 
-Situação do francês em 25/12/2026. Ele foi escrito sem o livro aberto e depois comparado com trechos que a busca mostra do Wikisource, da KardecPedia e do ipeak.net. Nenhuma pergunta foi comparada com a imagem da página.
+O francês das 60 foi comparado com a imagem das páginas em 25/12/2026, por IA. A página e o link de cada pergunta estão em `original`.
 
-| Perguntas | O que foi confirmado |
-| --- | --- |
-| 1, 2, 10, 17, 23, 26, 29, 30, 31 e 36 | Pergunta e resposta, palavra por palavra. |
-| As outras 50 | Só uma parte das palavras. O resto precisa ser conferido no livro. |
+- A grafia é a do livro, como "complétement", "privilége" e "au delà".
+- Três erros de impressão foram corrigidos: "pas" repetido na 14, "parce vous" na 25 e "l'ont peut" na 27.
+- A transcrição do [Wikisource](https://fr.wikisource.org/wiki/Le_Livre_des_Esprits), da mesma edição, tem pequenas diferenças em relação a estas páginas. Na 58, uma delas muda o sentido.
 
 ## Fora da lista, por enquanto
 

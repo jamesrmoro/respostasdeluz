@@ -5,10 +5,13 @@
   "capitulo": 3,
   "situacao": "rascunho",
   "revisadoPor": "",
+  "nota": "Algumas transcrições, como a do Wikisource, trazem “soient de la même matière” (sejam da mesma matéria). O livro de 1860 diz “voient de la même manière” (veem da mesma maneira), e a tradução segue o livro.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
-    "pergunta": "Les mondes les plus éloignés du soleil sont-ils privés de la lumière et de la chaleur, puisque le soleil ne se montre à eux qu’avec l’apparence d’une étoile ?",
+    "pagina": 21,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=6",
+    "conferido": true,
+    "pergunta": "Les mondes qui sont le plus éloignés du soleil sont-ils privés de lumière et de chaleur, puisque le soleil ne se montre à eux que sous l’apparence d’une étoile ?",
     "resposta": "Croyez-vous donc qu’il n’y ait pas d’autres sources de lumière et de chaleur que le soleil ; et comptez-vous pour rien l’électricité qui, dans certains mondes, joue un rôle qui vous est inconnu, et bien autrement important que sur la terre ? D’ailleurs, il n’est pas dit que tous les êtres voient de la même manière que vous, et avec des organes conformés comme les vôtres.",
     "subitens": []
   },

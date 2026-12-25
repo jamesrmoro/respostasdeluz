@@ -34,7 +34,6 @@ const mudadas = [...escolhidas].map((p) => ({
   ...p,
   situacao: desfazer ? 'rascunho' : 'aprovado',
   revisadoPor: desfazer ? '' : nome,
-  original: { ...p.original, conferido: !desfazer },
 }));
 const problemas = mudadas.flatMap((p) => conferir(p).map((aviso) => `  ${p.id}: ${aviso}`));
 if (problemas.length > 0) parar(`Nada foi mudado. Corrija antes:\n${problemas.join('\n')}`);
@@ -46,5 +45,5 @@ if (desfazer) {
   console.log(`De volta para rascunho: ${lista}.`);
 } else {
   console.log(`Aprovadas por ${nome}: ${lista}.`);
-  console.log('Fica registrado que o francês foi comparado com a edição antiga e que a tradução e a reflexão foram lidas.');
+  console.log('Fica registrado que a tradução foi lida ao lado do francês e que a reflexão respeita o livro.');
 }

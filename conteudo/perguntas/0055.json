@@ -8,9 +8,11 @@
   "nota": "Ideia da doutrina. A ciência atual ainda não encontrou vida fora da Terra.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 21,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=6",
+    "conferido": true,
     "pergunta": "Tous les globes qui circulent dans l’espace sont-ils habités ?",
-    "resposta": "Oui, et l’homme de la terre est loin d’être, comme il le croit, le premier en intelligence, en bonté et en perfection. Il y a pourtant des hommes qui se croient bien forts, qui s’imaginent que ce petit globe a seul le privilège d’avoir des êtres raisonnables. Orgueil et vanité ! Ils croient que Dieu a créé l’univers pour eux seuls.",
+    "resposta": "Oui, et l’homme de la terre est loin d’être, comme il le croit, le premier en intelligence, en bonté et en perfection. Il y a pourtant des hommes qui se croient bien forts, qui s’imaginent que ce petit globe a seul le privilége d’avoir des êtres raisonnables. Orgueil et vanité ! Ils croient que Dieu a créé l’univers pour eux seuls.",
     "subitens": []
   },
   "pergunta": "Todos os globos que circulam no espaço são habitados?",

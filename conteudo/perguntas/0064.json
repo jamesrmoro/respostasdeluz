@@ -7,12 +7,14 @@
   "revisadoPor": "",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 27,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C04.pdf#page=2",
+    "conferido": true,
     "pergunta": "Nous avons vu que l’esprit et la matière sont deux éléments constitutifs de l’univers, le principe vital en forme-t-il un troisième ?",
     "resposta": "C’est sans doute un des éléments nécessaires à la constitution de l’univers, mais il a lui-même sa source dans la matière universelle modifiée ; c’est un élément pour vous, comme l’oxygène et l’hydrogène qui pourtant ne sont pas des éléments primitifs, car tout cela part d’un même principe.",
     "subitens": [
       {
-        "pergunta": "Il semble résulter de là que la vitalité n’a pas son principe dans un agent primitif distinct, mais dans une propriété spéciale de la matière universelle, due à certaines modifications ?",
+        "pergunta": "Il semble résulter de là que la vitalité n’a pas son principe dans un agent primitif distinct, mais dans une propriété spéciale de la matière universelle, due à certaines modifications.",
         "resposta": "C’est la conséquence de ce que nous avons dit."
       }
     ]
@@ -22,7 +24,7 @@
   "subitens": [
     {
       "letra": "a",
-      "pergunta": "Parece resultar daí que a vitalidade não tem o seu princípio em um agente primitivo distinto, mas em uma propriedade especial da matéria universal, devida a certas modificações?",
+      "pergunta": "Parece resultar daí que a vitalidade não tem o seu princípio em um agente primitivo distinto, mas em uma propriedade especial da matéria universal, devida a certas modificações.",
       "resposta": "É a consequência do que dissemos."
     }
   ],

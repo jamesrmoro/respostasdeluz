@@ -7,9 +7,11 @@
   "revisadoPor": "",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 14,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C02.pdf#page=7",
+    "conferido": true,
     "pergunta": "Les molécules ont-elles une forme déterminée ?",
-    "resposta": "Sans doute, les molécules ont une forme, mais qui n’est pas appréciable pour vous.",
+    "resposta": "Sans doute les molécules ont une forme, mais qui n’est pas appréciable pour vous.",
     "subitens": [
       {
         "pergunta": "Cette forme est-elle constante ou variable ?",

@@ -7,18 +7,20 @@
   "revisadoPor": "",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 9,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C02.pdf#page=2",
+    "conferido": true,
     "pergunta": "On définit généralement la matière : ce qui a de l’étendue ; ce qui peut faire impression sur nos sens ; ce qui est impénétrable ; ces définitions sont-elles exactes ?",
-    "resposta": "À votre point de vue cela est exact, parce que vous ne parlez que d’après ce que vous connaissez ; mais la matière existe à des états qui vous sont inconnus ; elle peut être, par exemple, si éthérée et si subtile, qu’elle ne fasse aucune impression sur vos sens ; cependant c’est toujours de la matière, mais pour vous ce n’en serait pas.",
+    "resposta": "A votre point de vue cela est exact, parce que vous ne parlez que d’après ce que vous connaissez ; mais la matière existe à des états qui vous sont inconnus ; elle peut être, par exemple, tellement éthérée et subtile, qu’elle ne fasse aucune impression sur vos sens ; cependant c’est toujours de la matière, mais pour vous ce n’en serait pas.",
     "subitens": [
       {
         "pergunta": "Quelle définition pouvez-vous donner de la matière ?",
-        "resposta": "La matière est le lien qui enchaîne l’esprit ; c’est l’instrument qui le sert et sur lequel, en même temps, il exerce son action."
+        "resposta": "La matière est le lien qui enchaîne l’esprit ; c’est l’instrument qui le sert, et sur lequel, en même temps, il exerce son action."
       }
     ]
   },
   "pergunta": "Costumamos definir a matéria como aquilo que tem extensão, que pode impressionar os nossos sentidos e que é impenetrável. Essas definições são exatas?",
-  "resposta": "Do ponto de vista de vocês, sim, porque só falam a partir do que conhecem. Mas a matéria existe em estados que vocês desconhecem. Ela pode ser, por exemplo, tão etérea e tão sutil que não cause nenhuma impressão nos seus sentidos. Continua sendo matéria, mas, para vocês, não seria.",
+  "resposta": "Do ponto de vista de vocês, sim, porque só falam a partir do que conhecem. Mas a matéria existe em estados que vocês desconhecem. Ela pode ser, por exemplo, tão etérea e sutil que não cause nenhuma impressão nos seus sentidos. Continua sendo matéria, mas, para vocês, não seria.",
   "subitens": [
     {
       "letra": "a",

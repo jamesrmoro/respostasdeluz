@@ -8,8 +8,10 @@
   "nota": "O original diz “vos sauvages” (os selvagens de vocês), termo comum em 1860. A tradução deixa claro que a palavra é de quem pergunta. Confirmar se serve.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
-    "pergunta": "Le sentiment intime que nous avons en nous-mêmes de l’existence de Dieu, ne serait-il pas le fait de l’éducation et le produit d’idées acquises ?",
+    "pagina": 2,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C01.pdf#page=2",
+    "conferido": true,
+    "pergunta": "Le sentiment intime que nous avons en nous-mêmes de l’existence de Dieu ne serait-il pas le fait de l’éducation et le produit d’idées acquises ?",
     "resposta": "Si cela était, pourquoi vos sauvages auraient-ils ce sentiment ?",
     "subitens": []
   },

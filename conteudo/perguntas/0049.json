@@ -8,12 +8,14 @@
   "nota": "Também parte da geração espontânea, como a 46. As duas costumam ser lidas juntas.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
-    "pergunta": "Si le germe de l’espèce humaine se trouvait parmi les éléments organiques du globe, pourquoi ne se forme-t-il plus spontanément des hommes comme à leur origine ?",
+    "pagina": 19,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=4",
+    "conferido": true,
+    "pergunta": "Si le germe de l’espèce humaine se trouvait parmi les éléments organiques du globe, pourquoi ne se forme-t-il pas spontanément des hommes comme à leur origine ?",
     "resposta": "Le principe des choses est dans les secrets de Dieu ; cependant on peut dire que les hommes une fois répandus sur la terre ont absorbé en eux les éléments nécessaires à leur formation pour les transmettre selon les lois de la reproduction. Il en est de même des différentes espèces des êtres vivants.",
     "subitens": []
   },
-  "pergunta": "Se o germe da espécie humana estava entre os elementos orgânicos do globo, por que não se formam mais homens espontaneamente, como na origem?",
+  "pergunta": "Se o germe da espécie humana estava entre os elementos orgânicos do globo, por que não se formam homens espontaneamente, como na origem deles?",
   "resposta": "O princípio das coisas está nos segredos de Deus. Mesmo assim, pode-se dizer que os homens, uma vez espalhados pela Terra, absorveram em si os elementos necessários à sua formação para transmiti-los segundo as leis da reprodução. O mesmo acontece com as diferentes espécies de seres vivos.",
   "subitens": [],
   "reflexao": "O fermento do pão caseiro passa de vizinha em vizinha. Cada uma guarda um pouco e alimenta o da próxima. Passe adiante hoje algo que você recebeu: uma receita, um conselho, uma história.",

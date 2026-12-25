@@ -8,7 +8,9 @@
   "nota": "A ciência atual estima a idade da Terra em cerca de 4,5 bilhões de anos. Decidir se a pergunta entra.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 17,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=2",
+    "conferido": true,
     "pergunta": "Pouvons-nous connaître la durée de la formation des mondes : de la terre, par exemple ?",
     "resposta": "Je ne peux pas te le dire, car le Créateur seul le sait ; et bien fou qui prétendrait le savoir, ou connaître le nombre des siècles de cette formation.",
     "subitens": []

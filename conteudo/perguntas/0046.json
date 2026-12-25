@@ -8,7 +8,9 @@
   "nota": "Fala da geração espontânea, ideia da época que a ciência atual não aceita. Decidir se a pergunta entra.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 18,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=3",
+    "conferido": true,
     "pergunta": "Y a-t-il encore des êtres qui naissent spontanément ?",
     "resposta": "Oui, mais le germe primitif existait déjà à l’état latent. Vous êtes tous les jours témoins de ce phénomène. Les tissus de l’homme et des animaux ne renferment-ils pas les germes d’une multitude de vers qui attendent pour éclore la fermentation putride nécessaire à leur existence ? C’est un petit monde qui sommeille et qui se crée.",
     "subitens": []

@@ -7,9 +7,11 @@
   "revisadoPor": "",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
-    "pergunta": "L’esprit est-il indépendant de la matière, ou n’en est-il qu’une propriété, comme les couleurs sont des propriétés de la lumière et le son une propriété de l’air ?",
-    "resposta": "L’un et l’autre sont distincts ; mais il faut l’union et de l’esprit et de la matière pour intelligenter la matière.",
+    "pagina": 10,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C02.pdf#page=3",
+    "conferido": true,
+    "pergunta": "L’esprit est-il indépendant de la matière, ou n’en est-il qu’une propriété, comme les couleurs sont des propriétés de la lumière, et le son une propriété de l’air ?",
+    "resposta": "L’un et l’autre sont distincts ; mais il faut l’union de l’esprit et de la matière pour intelligenter la matière.",
     "subitens": [
       {
         "pergunta": "Cette union est-elle également nécessaire pour la manifestation de l’esprit ? (Nous entendons ici par esprit le principe de l’intelligence, abstraction faite des individualités désignées sous ce nom.)",

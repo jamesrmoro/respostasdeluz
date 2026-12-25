@@ -8,9 +8,11 @@
   "nota": "A data segue a cronologia religiosa usada na época. No livro, um comentário de Kardec vem logo depois. Decidir se a pergunta entra sem ele.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 19,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=4",
+    "conferido": true,
     "pergunta": "Pouvons-nous savoir à quelle époque vivait Adam ?",
-    "resposta": "À peu près à celle que vous lui assignez ; environ 4000 ans avant le Christ.",
+    "resposta": "A peu près celle que vous lui assignez ; environ 4,000 ans avant le Christ.",
     "subitens": []
   },
   "pergunta": "Podemos saber em que época viveu Adão?",

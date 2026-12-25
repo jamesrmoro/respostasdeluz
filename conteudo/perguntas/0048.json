@@ -8,7 +8,9 @@
   "nota": "A ciência atual estima essas datas com fósseis e métodos de datação. Decidir se a pergunta entra.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 19,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C03.pdf#page=4",
+    "conferido": true,
     "pergunta": "Pouvons-nous connaître l’époque de l’apparition de l’homme et des autres êtres vivants sur la terre ?",
     "resposta": "Non, tous vos calculs sont des chimères.",
     "subitens": []

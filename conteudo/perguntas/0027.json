@@ -8,13 +8,15 @@
   "nota": "Resposta mais longa das 60. Fala de fluidos elétrico e magnético com a ciência de 1860.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 10,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C02.pdf#page=3",
+    "conferido": true,
     "pergunta": "Il y aurait ainsi deux éléments généraux de l’univers : la matière et l’esprit ?",
-    "resposta": "Oui, et par-dessus tout cela Dieu, le créateur, le père de toutes choses ; ces trois choses sont le principe de tout ce qui existe, la trinité universelle. Mais, à l’élément matériel, il faut ajouter le fluide universel qui joue le rôle d’intermédiaire entre l’esprit et la matière proprement dite, trop grossière pour que l’esprit puisse avoir une action sur elle. Quoique, à un certain point de vue, on puisse le ranger dans l’élément matériel, il se distingue par des propriétés spéciales ; s’il était matière positivement, il n’y aurait pas de raison pour que l’esprit ne le fût pas aussi. Il est placé entre l’esprit et la matière ; il est fluide, comme la matière est matière ; susceptible, par ses innombrables combinaisons avec celle-ci, et sous l’action de l’esprit, de produire l’infinie variété des choses dont vous ne connaissez qu’une faible partie. Ce fluide universel, ou primitif, ou élémentaire, étant l’agent que l’esprit emploie, est le principe sans lequel la matière serait en état perpétuel de division, et n’acquerrait jamais les propriétés que la pesanteur lui donne.",
+    "resposta": "Oui, et par-dessus tout cela Dieu, le créateur, le père de toutes choses ; ces trois choses sont le principe de tout ce qui existe, la trinité universelle. Mais, à l’élément matériel, il faut ajouter le fluide universel qui joue le rôle d’intermédiaire entre l’esprit et la matière proprement dite, trop grossière pour que l’esprit puisse avoir une action sur elle. Quoique, à un certain point de vue, on puisse le ranger dans l’élément matériel, il se distingue par des propriétés spéciales ; s’il était matière positivement, il n’y aurait pas de raison pour que l’esprit ne le fût pas aussi. Il est placé entre l’esprit et la matière ; il est fluide, comme la matière est matière, susceptible, par ses innombrables combinaisons avec celle-ci, et sous l’action de l’esprit, de produire l’infinie variété des choses dont vous ne connaissez qu’une faible partie. Ce fluide universel, ou primitif, ou élémentaire, étant l’agent qu’emploie l’esprit, est le principe sans lequel la matière serait en état perpétuel de division, et n’acquerrait jamais les propriétés que lui donne la pesanteur.",
     "subitens": [
       {
         "pergunta": "Ce fluide serait-il celui que nous désignons sous le nom d’électricité ?",
-        "resposta": "Nous avons dit qu’il est susceptible d’innombrables combinaisons ; ce que vous appelez fluide électrique, fluide magnétique, sont des modifications du fluide universel, qui n’est, à proprement parler, qu’une matière plus parfaite, plus subtile, et que l’on peut regarder comme indépendante."
+        "resposta": "Nous avons dit qu’il est susceptible d’innombrables combinaisons ; ce que vous appelez fluide électrique, fluide magnétique, sont des modifications du fluide universel, qui n’est à proprement parler qu’une matière plus parfaite, plus subtile, et que l’on peut regarder comme indépendante."
       }
     ]
   },

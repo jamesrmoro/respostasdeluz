@@ -8,9 +8,11 @@
   "nota": "A resposta do livro é dura com quem não crê. A reflexão segue só a ideia da obra e do autor.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 3,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C01.pdf#page=3",
+    "conferido": true,
     "pergunta": "Où voit-on dans la cause première une intelligence suprême et supérieure à toutes les intelligences ?",
-    "resposta": "Vous avez un proverbe qui dit ceci : À l’œuvre on reconnaît l’ouvrier. Eh bien ! regardez l’œuvre et cherchez l’ouvrier. C’est l’orgueil qui engendre l’incrédulité. L’homme orgueilleux ne veut rien au-dessus de lui, c’est pourquoi il s’appelle esprit fort. Pauvre être, qu’un souffle de Dieu peut abattre !",
+    "resposta": "Vous avez un proverbe qui dit ceci : A l’œuvre on reconnaît l’ouvrier. Eh bien ! regardez l’œuvre et cherchez l’ouvrier. C’est l’orgueil qui engendre l’incrédulité. L’homme orgueilleux ne veut rien au-dessus de lui, c’est pourquoi il s’appelle esprit fort. Pauvre être, qu’un souffle de Dieu peut abattre !",
     "subitens": []
   },
   "pergunta": "Onde se vê, na causa primeira, uma inteligência suprema e superior a todas as inteligências?",

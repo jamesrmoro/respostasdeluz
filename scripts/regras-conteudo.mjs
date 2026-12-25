@@ -48,6 +48,11 @@ export function conferir(p) {
     exigir(frases >= 2 && frases <= 4, `reflexao precisa ter de 2 a 4 frases (tem ${frases})`);
   }
 
+  if (p.original?.conferido) {
+    const { pagina, imagem } = p.original;
+    exigir(inteiro(pagina, 1) && /^https:\/\//.test(imagem), 'francês conferido sem a página do livro (original.pagina e original.imagem)');
+  }
+
   if (p.situacao === 'aprovado') {
     exigir(!vazio(p.revisadoPor), 'aprovada sem o nome de quem revisou (revisadoPor)');
     exigir(p.original?.conferido === true, 'aprovada sem conferir o francês na edição antiga (original.conferido)');

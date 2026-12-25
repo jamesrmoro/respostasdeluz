@@ -7,7 +7,9 @@
   "revisadoPor": "",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 12,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C02.pdf#page=5",
+    "conferido": true,
     "pergunta": "La matière est-elle formée d’un seul ou de plusieurs éléments ?",
     "resposta": "Un seul élément primitif. Les corps que vous regardez comme des corps simples ne sont pas de véritables éléments, mais des transformations de la matière primitive.",
     "subitens": []

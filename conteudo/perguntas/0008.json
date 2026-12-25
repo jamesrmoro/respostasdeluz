@@ -8,9 +8,11 @@
   "nota": "A resposta do livro é dura com quem pensa diferente. A reflexão não entra nesse debate.",
   "original": {
     "fonte": "2ª edição, Paris, Didier, 1860",
-    "conferido": false,
+    "pagina": 3,
+    "imagem": "https://bibliadocaminho.com/TK_PDFs/Lde1860/LdeP1C01.pdf#page=3",
+    "conferido": true,
     "pergunta": "Que penser de l’opinion qui attribue la formation première à une combinaison fortuite de la matière, autrement dit au hasard ?",
-    "resposta": "Autre absurdité ! Quel homme de bon sens peut regarder le hasard comme un être intelligent ? Et puis qu’est-ce que le hasard ? Rien.",
+    "resposta": "Autre absurdité ! Quel homme de bon sens peut regarder le hasard comme un être intelligent ? Et puis, qu’est-ce que le hasard ? Rien.",
     "subitens": []
   },
   "pergunta": "O que pensar da opinião que atribui a formação primeira a uma combinação fortuita da matéria, ou seja, ao acaso?",
