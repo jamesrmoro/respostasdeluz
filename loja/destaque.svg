@@ -1,0 +1,78 @@
+<!-- Imagem de destaque da Google Play. O PNG sai de npm run loja, que carrega a fonte Baloo 2. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" fill="none">
+  <defs>
+    <g id="nuvem">
+      <rect x="-52" y="-12" width="104" height="26" rx="13" />
+      <circle cx="-18" cy="-14" r="19" />
+      <circle cx="12" cy="-20" r="25" />
+    </g>
+    <path id="pinheiro" d="M0-44 14-20H7L20 4H-20L-7-20H-14Z" stroke-width="4" stroke-linejoin="round" />
+  </defs>
+
+  <path d="M0 0H1024V500H0Z" fill="#2A2468" />
+  <g fill="#3A3385">
+    <use href="#nuvem" transform="translate(96 190) scale(1.15)" />
+    <use href="#nuvem" transform="translate(962 196) scale(1.15)" />
+    <use href="#nuvem" transform="translate(300 232) scale(.62)" />
+    <use href="#nuvem" transform="translate(742 224) scale(.7)" />
+  </g>
+
+  <!-- O sol do logo -->
+  <g transform="translate(512 330) scale(.92)" fill="#FFC533">
+    <circle r="98" />
+    <path
+      d="M0-134V-176M82-106 108-139M-82-106-108-139M130-32 171-43M-130-32-171-43"
+      stroke="#FFC533"
+      stroke-width="30"
+      stroke-linecap="round"
+    />
+  </g>
+
+  <!-- Colinas e o caminho até a luz -->
+  <path d="M0 318C90 268 236 276 344 332 436 380 588 380 680 332 788 276 934 268 1024 318V500H0Z" fill="#3A3385" />
+  <path d="M0 392C150 344 330 340 420 366 474 382 550 382 604 366 694 340 874 344 1024 392V500H0Z" fill="#4D46A3" />
+  <path
+    d="M506 366C508 382 546 388 546 404 546 424 460 434 448 462 442 476 446 490 454 500H606C586 486 570 472 576 456 584 436 606 424 598 402 590 382 526 382 520 366Z"
+    fill="#CFCBF2"
+  />
+
+  <!-- Árvore -->
+  <path d="M176 392C182 356 182 330 176 296H204C200 330 202 356 210 392Z" fill="#CFCBF2" />
+  <g fill="#4D46A3">
+    <circle cx="136" cy="272" r="38" />
+    <circle cx="246" cy="274" r="36" />
+  </g>
+  <g fill="#6A62C2">
+    <circle cx="156" cy="242" r="42" />
+    <circle cx="226" cy="240" r="42" />
+    <circle cx="190" cy="220" r="44" />
+    <circle cx="190" cy="268" r="40" />
+  </g>
+  <g fill="#FFE08A">
+    <circle cx="150" cy="244" r="7.5" />
+    <circle cx="192" cy="212" r="7.5" />
+    <circle cx="232" cy="242" r="7.5" />
+    <circle cx="190" cy="270" r="7.5" />
+    <circle cx="128" cy="282" r="7.5" />
+    <circle cx="250" cy="284" r="7.5" />
+  </g>
+
+  <!-- Casa com a luz acesa -->
+  <path d="M842 262V232H860V276" fill="#CFCBF2" />
+  <path d="M748 292H872V372H748Z" fill="#FFFBF2" />
+  <path d="M810 236 890 298H730Z" fill="#6A62C2" stroke="#6A62C2" stroke-width="10" stroke-linejoin="round" />
+  <rect x="764" y="310" width="38" height="32" rx="5" fill="#FFC533" />
+  <path d="M783 310V342M764 326H802" stroke="#FFFBF2" stroke-width="5" />
+  <path d="M820 374V334A16 16 0 0 1 852 334V374Z" fill="#4D46A3" />
+  <circle cx="845" cy="346" r="2.8" fill="#FFC533" />
+  <g fill="#2A2468" stroke="#2A2468">
+    <use href="#pinheiro" transform="translate(934 372) scale(1.05)" />
+    <use href="#pinheiro" transform="translate(976 384) scale(.75)" />
+    <use href="#pinheiro" transform="translate(74 376) scale(.95)" />
+    <use href="#pinheiro" transform="translate(36 388) scale(.68)" />
+  </g>
+
+  <text x="512" y="116" text-anchor="middle" font-family="'Baloo 2', sans-serif" font-weight="800" font-size="94" fill="#FFFFFF">
+    Respostas <tspan fill="#FFC533">de Luz</tspan>
+  </text>
+</svg>

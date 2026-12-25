@@ -93,12 +93,15 @@
   }
 }
 
-/* A página do livro */
+/* A página do livro. Cobre 1px do céu, para não sobrar uma linha fina na emenda. */
 .pagina {
+  position: relative;
   display: flex;
   flex: 1;
   flex-direction: column;
-  padding: 10px 24px 28px;
+  margin-top: -1px;
+  padding: 11px 24px 28px;
+  background: var(--papel);
 }
 
 .rotulo {

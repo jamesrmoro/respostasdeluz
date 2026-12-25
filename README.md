@@ -43,12 +43,40 @@ npm run deploy
 
 O comando confere o conteúdo, roda os testes, gera a pasta `dist/` e envia. Se nenhuma pergunta estiver aprovada, ele para antes de publicar.
 
+Quem já tem o app recebe a versão nova na abertura seguinte.
+
+Para a Google Play, siga `loja/LEIA-ME.md`.
+
+## Vitrine "Outros apps"
+
+A lista fica em `public/vitrine/apps.json`. Para acrescentar um app:
+
+1. Ponha o ícone em `public/vitrine/icones/`, de preferência em WebP com 192 x 192.
+2. Acrescente o app em `apps`, com o endereço do Firebase no lugar de `ENDERECO`:
+
+```json
+{
+  "pacote": "br.com.exemplo.app",
+  "nome": "Nome do app",
+  "icone": "https://ENDERECO/vitrine/icones/nome-do-app.webp",
+  "link": "https://play.google.com/store/apps/details?id=br.com.exemplo.app",
+  "ordem": 1,
+  "ativo": true
+}
+```
+
+3. Publique com `npm run deploy`. A lista muda em cerca de 5 minutos, sem versão nova na loja.
+
+Só entram links `https://`. Os outros apps da Sprint Codes podem ler o mesmo arquivo, e cada um esconde a si mesmo pelo `pacote`.
+
 ## Pastas
 
 | Pasta | O que tem |
 | --- | --- |
 | `conteudo/` | Francês, traduções e revisão. Não vai para a hospedagem. Veja `conteudo/LEIA-ME.md`. |
-| `public/` | Ícones, manifest e as perguntas aprovadas. |
+| `loja/` | Imagens, textos e passo a passo da Google Play. Não vai para a hospedagem. |
+| `privacidade/` | Página da política de privacidade. |
+| `public/` | Ícones, manifest, a vitrine e as perguntas aprovadas. |
 | `scripts/` | Regras do conteúdo, folha de revisão, aprovação e geração de `public/data/perguntas.json`. |
 | `src/telas/` | As telas. |
 | `src/dados/` | Pergunta do dia, favoritas e tamanho da letra. |
@@ -60,7 +88,11 @@ O comando confere o conteúdo, roda os testes, gera a pasta `dist/` e envia. Se 
 | Decisão | Valor de agora | Onde trocar |
 | --- | --- | --- |
 | Projeto no Firebase | `respostas-de-luz` | `.firebaserc` |
-| Package ID | `br.com.sprintcodes.respostasdeluz` | `public/manifest.webmanifest` |
+| Package ID | `br.com.sprintcodes.respostasdeluz` | `src/config.ts` e `public/manifest.webmanifest` |
 | Edição em francês | 2ª edição, Paris, Didier, 1860 | `conteudo/` |
-| Quem revisa o conteúdo | Ninguém ainda | `revisadoPor`, em cada pergunta |
+| Quem revisa o conteúdo | Ninguém ainda | `npm run aprovar` |
+| Contato | `contato@sprintcodes.com.br`, sem WhatsApp | `public/vitrine/apps.json`, `src/config.ts` e `privacidade/index.html` |
+| Endereço do `apps.json` | Junto deste app, em `/vitrine/apps.json` | `src/config.ts` |
+| Apps da vitrine | Nenhum ainda | `public/vitrine/apps.json` |
+| Política de privacidade | Rascunho, à espera da sua revisão | `privacidade/index.html` |
 | Primeira pergunta | Cada pessoa começa da 1 | `src/dados/progresso.ts` |

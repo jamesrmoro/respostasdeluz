@@ -1,6 +1,6 @@
 {
   "name": "respostas-de-luz",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Uma pergunta de O Livro dos Espíritos por dia, com a resposta do livro e uma reflexão.",
@@ -13,6 +13,7 @@
     "conteudo": "node scripts/gerar-conteudo.mjs",
     "folha": "node scripts/folha-de-revisao.mjs",
     "aprovar": "node scripts/aprovar.mjs",
+    "loja": "node scripts/imagens-da-loja.mjs",
     "build": "npm run conteudo && tsc --noEmit && vite build",
     "preview": "vite preview",
     "deploy": "npm run conteudo -- --publicar && npm test && npm run build && npx firebase-tools deploy --only hosting"
